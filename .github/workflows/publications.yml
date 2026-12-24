@@ -82,9 +82,21 @@ jobs:
   publish:
     needs: update
     runs-on: ubuntu-latest
-    permissions: { pages: write, id-token: write }
+    permissions: { pages: write, id-token: write, actions: read }
     environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
     steps:
+      - name: Let any publish from the branch finish first
+        # Only matters while Settings > Pages is set to "Deploy from a branch",
+        # which would otherwise replace the site with the README.
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          sleep 20
+          for i in $(seq 40); do
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?event=dynamic&per_page=5" --jq '[.workflow_runs[] | select(.status != "completed")] | length' || echo 0)
+            [ "$n" = 0 ] && break
+            sleep 10
+          done
+          sleep 10
       - id: deploy
         uses: actions/deploy-pages@v5
 
