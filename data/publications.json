@@ -819,6 +819,42 @@
   "emailed": "baseline"
  },
  {
+  "doi": "10.1007/s11160-025-09931-0",
+  "title": "Unveiling the fishing history of threatened Brazilian parrotfishes through local ecological knowledge",
+  "year": 2025,
+  "date": "2025-03-29",
+  "type": "journal-article",
+  "journal": "Reviews in Fish Biology and Fisheries",
+  "volume": "35",
+  "issue": "2",
+  "pages": "755-774",
+  "oa_url": "",
+  "authors": [
+   "Luísa Valentim Melo de Vasconcelos Queiroz-Véras",
+   "Beatrice Padovani Ferreira",
+   "Thais Christina Torres de Oliveira",
+   "Drausio Pinheiro Véras",
+   "Camila Brasil Louro da Silveira",
+   "Natália Carvalho Roos",
+   "Renata Fonseca Landim",
+   "Marina Consuli Tischer",
+   "Matheus Oliveira Freitas",
+   "Alexandre Schiavetti",
+   "Carlos Werner Hackradt",
+   "Fabiana Cézar Félix-Hackradt",
+   "João Lucas Leão Feitosa"
+  ],
+  "members": [
+   "Beatrice Padovani Ferreira"
+  ],
+  "groups": [
+   "wrasse"
+  ],
+  "abstract_only": false,
+  "added": "2026-12-24",
+  "emailed": null
+ },
+ {
   "doi": "10.11647/obp.0395.02",
   "title": "2. Conservation as a marathon vs. a sprint",
   "year": 2025,
