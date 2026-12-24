@@ -274,6 +274,12 @@ def record(p, members, trusted=False):
     return r
 
 
+def search_from(today, last_month):
+    """1 January of this year, or of last year in the first months, when
+    December papers are still reaching the databases."""
+    return f"{today.year - (today.month <= last_month)}-01-01"
+
+
 def main():
     members = load_members()
     state = load_json(STATE, {"searched": []})
@@ -287,7 +293,8 @@ def main():
     yes = {k for k, d in by_doi.items() if d["decision"] in ("yes", "y")}
     no = {k for k, d in by_doi.items() if d["decision"] in ("no", "n")}
 
-    window = f"{dt.date.today().year - config().get('lookback_years', 2)}-01-01"
+    window = search_from(dt.date.today(), config().get("include_last_year_until_month", 3))
+    print(f"Searching papers published since {window}. New members and new sources get one full search.")
     sources = [("Crossref", crossref), ("Europe PMC", europepmc)] + ([("OpenAlex", openalex)] if OA_KEY else [])
     if not OA_KEY:
         print("OpenAlex skipped: no OPENALEX_API_KEY. Older papers may be missed.")

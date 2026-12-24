@@ -39,6 +39,8 @@ Never put email addresses in a file here: everyone can read a public repository.
 
 **Change the email months.** Edit `digest_months` in `config.json`.
 
+**Change the years searched.** Each search covers only the current year. From January to March it also covers last year, because December papers often reach the databases late. To change that, edit `include_last_year_until_month` in `config.json` (`0` means never). Papers already listed always stay. A newly added member gets one full search of all years.
+
 **Change which fish count.** Edit the word lists in `scripts/topics.py`.
 
 ## Limits

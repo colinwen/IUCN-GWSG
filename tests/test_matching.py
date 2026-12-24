@@ -1,3 +1,4 @@
+import datetime as dt
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
@@ -28,4 +29,8 @@ assert topics.groups("Reef sharks behind the reef") == []
 assert topics.groups("A spawning aggregation of Nassau grouperEpinephelus striatus (Pisces: Serranidae)") == ["grouper"]
 assert topics.groups("Plectranthias raki (Teleostei, Serranidae)") == []
 assert topics.related("Fish spawning aggregations")
+assert update.search_from(dt.date(2027, 1, 1), 3) == "2026-01-01"
+assert update.search_from(dt.date(2027, 3, 1), 3) == "2026-01-01"
+assert update.search_from(dt.date(2027, 4, 1), 3) == "2027-01-01"
+assert update.search_from(dt.date(2027, 1, 1), 0) == "2027-01-01"
 print("Matching checks passed.")
