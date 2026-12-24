@@ -91,7 +91,8 @@ _BINOMIAL = re.compile(r"\b(" + "|".join(_GENUS) + r") ([a-z]{4,})\b")
 _NOT_EPITHET = {"species", "from", "with", "that", "were", "have", "spawning", "wrasses", "wrasse", "groupers", "grouper", "genus",
                 "based", "complex", "which", "this", "these", "their", "between", "populations", "genera", "parrotfish",
                 "parrotfishes", "larvae", "juveniles", "coral", "reef", "fishes", "aggregations", "within", "using", "phylogeny",
-                "inferred", "comprises", "finifenmaasp"}
+                "inferred", "comprises", "finifenmaasp", "only", "form", "forms", "julisand", "ascensionisand", "maculates",
+                "also", "into", "than", "other", "where", "both", "found", "comprise", "including"}
 
 
 COMMON = {label: name for label, name in (line.split(" = ") for line in """

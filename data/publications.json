@@ -5177,9 +5177,7 @@
    "Eastern Pacific",
    "New World Halichoeres"
   ],
-  "species": [
-   "Halichoeres form"
-  ],
+  "species": [],
   "subjects": [
    "Genetics and eDNA"
   ],
@@ -5673,9 +5671,7 @@
    "wrasse"
   ],
   "keywords": [],
-  "species": [
-   "Thalassoma ascensionisand"
-  ],
+  "species": [],
   "subjects": [
    "Juveniles and nursery habitat",
    "Feeding and behaviour"
@@ -8337,7 +8333,6 @@
   ],
   "keywords": [],
   "species": [
-   "Coris julisand",
    "Centrolabrus caeruleus"
   ],
   "subjects": [],
@@ -9478,7 +9473,6 @@
   ],
   "keywords": [],
   "species": [
-   "Cephalopholis only",
    "Anyperodon leucogrammicus"
   ],
   "subjects": [
@@ -9991,7 +9985,6 @@
   ],
   "keywords": [],
   "species": [
-   "Plectropomus maculates",
    "Plectropomus maculatus",
    "Coral trouts (Plectropomus)"
   ],
