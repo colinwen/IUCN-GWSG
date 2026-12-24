@@ -37,6 +37,8 @@ Never put email addresses in a file here: everyone can read a public repository.
 
 **Highlights.** Drafts are in `data/highlights.json` and appear only on the unlisted page `review.html`. Send that link to the authors. When an author confirms, change that highlight's `status` to `confirmed` and put their name in `confirmed_by`. It then appears on the public Highlights page. Check that the reply really came from an author: anyone can open the page. To let authors reply to you by email in one click, put your address in `confirm_email` in `config.json`. It will be public.
 
+The pictures are in `site/art`, drawn by `tools/scenes.py`. A highlight uses one through its `image` field; without it, the page draws a plain chart. An entry marked `replaces` is a new version of a published highlight: when it is confirmed, delete the old entry.
+
 **Find a member.** Fish, subjects and places are picked from titles, abstracts and keywords by the lists in `scripts/tags.py`.
 
 **Approve an email.** GitHub notifies you. Open the run, read the list under "Papers in the next email", then Review deployments > Approve.

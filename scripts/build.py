@@ -55,6 +55,9 @@ def main():
     write_page("highlights.html", embed({**common, "cards": ready, "review": False}), cfg)
     write_page("highlights.html", embed({**common, "cards": [c for c in cards if c not in ready], "review": True}), cfg, "review.html")
 
+    if (ROOT / "site/art").exists():
+        shutil.copytree(ROOT / "site/art", OUT / "art")
+
     items = ""
     for p in sorted(pubs, key=lambda p: (p["added"], p["date"]), reverse=True)[:50]:
         when = dt.datetime.fromisoformat(p["added"]).replace(tzinfo=dt.timezone.utc)

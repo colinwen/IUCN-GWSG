@@ -10,6 +10,7 @@
 .card{display:grid;grid-template-columns:minmax(0,27rem) minmax(0,1fr);gap:2.5rem;border-top:1px solid var(--line);padding:2rem 0}
 .card:first-child{border-top:0}
 .card svg{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.pic{position:relative}.pic img{width:100%;height:auto;display:block;border:1px solid var(--line)}.flag{position:absolute;top:0;right:0;background:var(--trout);color:#fff;font-weight:600;font-size:.75rem;line-height:1.3;padding:0 .6rem}
 .card h2{font-size:1.5rem;margin:0 0 .6rem}.card p{margin:0 0 .8rem;max-width:62ch}
 .state{font-weight:600;color:var(--trout)}.state.ok{color:var(--wrasse)}
 .soft{color:var(--soft)}.row{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.1rem 0 0}
@@ -59,7 +60,10 @@ function poster(h){const W=1080,H=1350,m=80,g=s('svg',{xmlns:NS,viewBox:'0 0 '+W
  g.append(s('rect',{y:foot+14,width:W,height:H-foot-14,fill:C.ink}));
  g.append(s('text',{x:m,y:foot+58,'font-size':25,fill:'#fff'},wrap(names(h.authors)+' ('+h.year+'). '+h.journal,W-2*m,25)[0]));
  g.append(s('text',{x:m,y:foot+94,'font-size':25,fill:'#cfe1e3'},'doi.org/'+h.doi));return g}
-function save(g,h){const u=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(g)],{type:'image/svg+xml'})),i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=1080;c.height=1350;c.getContext('2d').drawImage(i,0,0,1080,1350);URL.revokeObjectURL(u);c.toBlob(b=>{const a=el('a');a.href=URL.createObjectURL(b);a.download=(h.status==='confirmed'?'':'draft-')+h.doi.replace(/[^\w]+/g,'-')+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)})};i.src=u}
+function picture(h){const f=el('div','pic'),i=el('img');i.src='art/'+encodeURIComponent(h.image);i.width=1080;i.height=1350;i.alt=h.headline+'. '+h.message+' '+h.meaning+' '+h.caveat;f.append(i);if(h.status!=='confirmed')f.append(el('span','flag','Draft'));return f}
+function savePicture(f,h){const c=document.createElement('canvas'),x=c.getContext('2d');c.width=1080;c.height=1350;x.drawImage(f.querySelector('img'),0,0,1080,1350);if(h.status!=='confirmed'){x.fillStyle=C.trout;x.fillRect(960,0,120,42);x.fillStyle='#fff';x.font='600 28px '+FONT;x.textAlign='center';x.fillText('Draft',1020,30)}c.toBlob(b=>out(b,h))}
+function out(b,h){const a=el('a');a.href=URL.createObjectURL(b);a.download=(h.status==='confirmed'?'':'draft-')+h.doi.replace(/[^\w]+/g,'-')+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+function save(g,h){if(h.image)return savePicture(g,h);const u=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(g)],{type:'image/svg+xml'})),i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=1080;c.height=1350;c.getContext('2d').drawImage(i,0,0,1080,1350);URL.revokeObjectURL(u);c.toBlob(b=>out(b,h))};i.src=u}
 async function copy(t,b,area){let ok=true;try{await navigator.clipboard.writeText(t)}catch(e){area.select();ok=document.execCommand('copy')}const old=b.dataset.t||(b.dataset.t=b.textContent);b.textContent=ok?'Copied':'Select the text and copy it';setTimeout(()=>b.textContent=old,2500)}
 function check(h,box){const r=el('div','row'),p=el('div');
  const open=ok=>{p.textContent='';const d=el('div','panel'),l=el('label','',ok?'Your confirmation. Add your name.':'What should change? Add your name.'),t=el('textarea');
@@ -70,7 +74,7 @@ function check(h,box){const r=el('div','row'),p=el('div');
   if(D.repo){const a=el('a','btn quiet','Send with a GitHub account');a.target='_blank';a.rel='noopener';const set=()=>a.href='https://github.com/'+D.repo+'/issues/new?title='+encodeURIComponent(subject)+'&body='+encodeURIComponent(t.value);t.addEventListener('input',set);set();q.append(a)}
   d.append(q);if(D.repo)d.append(el('p','soft','Anything sent through GitHub is public.'));d.lastChild.style.margin='.8rem 0 0';p.append(d);t.focus();const at=t.value.indexOf('Name: ')+6;t.setSelectionRange(at,at);t.scrollTop=0};
  [['Confirm this summary',1,''],['Suggest a change',0,' quiet']].forEach(([x,ok,c])=>{const b=el('button','btn'+c,x);b.type='button';b.onclick=()=>open(ok);r.append(b)});box.append(r,p)}
-function card(h){const a=el('article','card'),g=poster(h),l=el('div'),r=el('div'),ok=h.status==='confirmed';l.append(g);
+function card(h){const a=el('article','card'),g=h.image?picture(h):poster(h),l=el('div'),r=el('div'),ok=h.status==='confirmed';l.append(g);
  r.append(el('p','state'+(ok?' ok':''),ok?'Checked by '+(h.confirmed_by||'an author'):'Draft, not yet checked by an author'),el('h2','',h.headline));
  if(!ok)r.append(el('p','','If you are an author, please check that the text and numbers on the graphic are right and not overstated.'));
  if(!ok&&h.question)r.append(el('p','ask','Question for the authors: '+h.question));
