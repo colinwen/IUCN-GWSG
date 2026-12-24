@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{site_title}} | {{group_name}}</title>
+<meta name="description" content="Publications on groupers and wrasses by members of the {{group_name}}.">
+<link rel="alternate" type="application/rss+xml" title="{{site_title}}" href="feed.xml">
+<style>
+:root{--water:#eaf2f3;--ink:#10343c;--soft:#47636a;--line:#b9cfd2;--trout:#b3372b;--wrasse:#0b7d74;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.55 Seravek,"Gill Sans Nova",Ubuntu,Calibri,"Source Sans Pro","Segoe UI",sans-serif}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:.18em}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:3px solid var(--wrasse);outline-offset:2px}
+header{background:var(--water);padding:2.5rem 0 1.25rem}
+h1{font-size:clamp(2.1rem,5.6vw,3.5rem);line-height:1.04;letter-spacing:-.02em;font-weight:600;margin:.4rem 0 .7rem}
+header p{margin:0;max-width:62ch}
+.group{color:var(--soft)}
+.plot{margin-top:2rem;overflow-x:auto;padding:4px 4px 0}
+.years{display:flex;align-items:flex-end;gap:2px;min-width:100%;width:max-content}
+.yr{flex:1 0 18px;min-width:18px;background:none;border:0;border-radius:4px;padding:0 0 .2rem;font:inherit;color:inherit;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:var(--h)}
+button.yr{cursor:pointer}
+button.yr:hover,.yr[aria-pressed=true]{background:#cfe1e3}
+.stack{display:flex;flex-direction:column-reverse;align-items:center;gap:var(--gap)}
+.mark{display:block;width:var(--m);height:var(--m);background:var(--trout);border-radius:50%}
+.mark.wrasse{background:var(--wrasse);border-radius:1px;width:calc(var(--m)*1.35);height:calc(var(--m)*.6);margin:calc(var(--m)*.2) 0}
+.mark.both{background:linear-gradient(90deg,var(--trout) 50%,var(--wrasse) 50%)}
+.lab{height:1.5rem;margin-top:.35rem;font-size:.8125rem;color:var(--soft);white-space:nowrap;width:0;display:flex;justify-content:center}
+.key{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;font-size:.9375rem;color:var(--soft);margin-top:.6rem}
+.key span{display:inline-flex;align-items:center;gap:.5rem;--m:11px}
+.tools{display:grid;grid-template-columns:2fr 1.3fr 1.3fr;gap:1rem;padding:1.5rem 0 1rem}
+label{display:block;font-size:.9375rem;color:var(--soft)}
+input,select{width:100%;font:inherit;color:var(--ink);background:var(--paper);border:1px solid #7f9ca1;border-radius:3px;padding:.55rem .6rem;margin-top:.2rem;height:2.9rem}
+.status{display:flex;flex-wrap:wrap;gap:.25rem 1rem;align-items:baseline;margin:0;padding-bottom:.6rem}
+.clear{font:inherit;background:none;border:0;padding:0;color:var(--wrasse);text-decoration:underline;cursor:pointer}
+section{display:grid;grid-template-columns:7rem minmax(0,1fr);border-top:1px solid var(--line);padding:1.4rem 0}
+h2{font-size:1.6rem;line-height:1.2;font-weight:600;margin:0}
+ol{list-style:none;margin:0;padding:0}
+li,h3,.tools>*{min-width:0;overflow-wrap:anywhere}li{padding:0 0 1.35rem 1.35rem;position:relative;max-width:76ch}
+li>.mark{--m:10px;position:absolute;left:0;top:.5rem}
+li>.mark.wrasse{left:-2px}
+h3{font-size:1.125rem;line-height:1.35;font-weight:600;margin:0}
+li p{margin:.15rem 0 0;color:var(--soft)}
+li b{color:var(--ink);font-weight:600}
+.new{font-weight:600;color:var(--trout)}
+footer{background:var(--ink);color:#e3eef0;margin-top:2rem;padding:2rem 0}
+footer p{margin:0 0 .5rem;max-width:70ch}
+@media(max-width:640px){.tools{grid-template-columns:minmax(0,1fr);gap:.7rem}section{grid-template-columns:minmax(0,1fr);gap:.8rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<p class="group">{{group_name}}</p>
+<h1>{{site_title}}</h1>
+<p>Research by the group’s members. Each mark is one publication. Select a year to see its papers.</p>
+<div class="plot"><div class="years" id="years"></div></div>
+<div class="key"><span><i class="mark"></i>Groupers</span><span><i class="mark wrasse"></i>Wrasses and parrotfishes</span><span><i class="mark both"></i>Both</span></div>
+</div></header>
+<main class="wrap">
+<div class="tools">
+<label>Search titles, authors and journals<input id="q" type="search" autocomplete="off"></label>
+<label>Member<select id="member"><option value="">All members</option></select></label>
+<label>Fish<select id="fish"><option value="">Groupers and wrasses</option><option value="grouper">Groupers</option><option value="wrasse">Wrasses and parrotfishes</option></select></label>
+</div>
+<p class="status"><span id="count" role="status"></span><button class="clear" id="clear" hidden>Clear filters</button></p>
+<div id="list"></div>
+<noscript><p>This list needs JavaScript. The latest papers are also in the <a href="feed.xml">news feed</a>.</p></noscript>
+</main>
+<footer><div class="wrap">
+<p id="checked"></p>
+<p>Records come from Crossref, Europe PMC and OpenAlex, matched to members by author ID and name. Papers are listed when the title or abstract names a grouper, wrasse or parrotfish. A paper may be missing or listed by mistake.</p>
+<p><a href="feed.xml">Follow new papers in a feed reader</a></p>
+</div></footer>
+<script type="application/json" id="data">{{data}}</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),NONE='No date';
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const norm=s=>s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const kind=p=>p.groups.length>1?' both':p.groups[0]==='wrasse'?' wrasse':'';
+const fmt=d=>new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+const safe=u=>/^https?:\/\//i.test(u)?u:'';
+D.pubs.forEach(p=>{p.text=norm([p.title.replace(/<\/?i>/g,''),p.authors.join(' '),p.members.join(' '),p.journal,p.year].join(' '))});
+const first=D.pubs.map(p=>p.added).sort()[0];
+let year='';
+function titled(node,t){t.split(/(<i>.*?<\/i>)/).forEach(s=>{const m=s.match(/^<i>(.*)<\/i>$/);node.append(m?el('i','',m[1]):s)})}
+function matches(skipYear){const q=norm($('q').value).split(/\s+/).filter(Boolean),m=$('member').value,f=$('fish').value;
+ return D.pubs.filter(p=>q.every(w=>p.text.includes(w))&&(!m||p.members.includes(m))&&(!f||p.groups.includes(f))&&(skipYear||!year||String(p.year||NONE)===year))}
+function plot(){const ys=D.pubs.map(p=>p.year).filter(Boolean),box=$('years');if(!ys.length)return;
+ const focus=document.activeElement&&document.activeElement.dataset.y,by={};matches(true).forEach(p=>(by[p.year]=by[p.year]||[]).push(p));
+ const all={};D.pubs.forEach(p=>all[p.year]=(all[p.year]||0)+1);delete all[null];
+ const top=Math.max(...Object.values(all)),room=innerWidth<=640?150:195,step=Math.min(17,room/top);
+ box.style.setProperty('--m',Math.max(2,step*.78)+'px');box.style.setProperty('--gap',step*.2+'px');box.style.setProperty('--h',step*top+42+'px');box.textContent='';
+ for(let y=Math.min(...ys);y<=Math.max(...ys);y++){const ps=by[y]||[],b=el(ps.length?'button':'div','yr'),s=el('span','stack');
+  if(ps.length){b.type='button';b.dataset.y=y;b.setAttribute('aria-pressed',String(y)===year);b.setAttribute('aria-label',y+': '+ps.length+(ps.length===1?' publication':' publications'));b.title=b.getAttribute('aria-label');b.onclick=()=>{year=year===String(y)?'':String(y);draw()}}
+  ps.slice().sort((a,c)=>kind(a).localeCompare(kind(c))).forEach(p=>s.append(el('span','mark'+kind(p))));
+  b.append(s,el('span','lab',y%5===0?y:''));box.append(b)}
+ if(focus){const b=box.querySelector('[data-y="'+focus+'"]');if(b)b.focus()}}
+function item(p){const li=el('li'),h=el('h3'),a=el('a');a.href='https://doi.org/'+encodeURI(p.doi).replace(/#/g,'%23').replace(/\?/g,'%3F');titled(a,p.title);h.append(a);li.append(el('span','mark'+kind(p)),h);
+ const au=el('p'),show=p.authors.length>12?p.authors.slice(0,10):p.authors;au.append(show.join(', ')+(show.length<p.authors.length?', and '+(p.authors.length-show.length)+' more':''));li.append(au);
+ const j=el('p');if(p.journal){const i=el('i');titled(i,p.journal);j.append(i)}
+ const v=p.volume?(p.journal?' ':'')+p.volume+(p.issue?'('+p.issue+')':''):'';j.append(v+(p.pages?(v||p.journal?', ':'')+p.pages:''));
+ if(p.type==='posted-content')j.append(j.textContent?', preprint':'Preprint');if(p.type==='dissertation')j.append(j.textContent?', dissertation':'Dissertation');if(j.textContent)li.append(j);
+ const m=el('p');m.append(p.members.length>1?'Members: ':'Member: ',el('b','',p.members.join(', ')));
+ if(safe(p.oa_url)){const o=el('a','','Free full text');o.href=p.oa_url;m.append('. ',o)}
+ if(p.added>first&&p.year>=new Date().getFullYear()-1&&Date.now()-Date.parse(p.added)<75*864e5)m.append('. ',el('span','new','New'));
+ if(p.abstract_only)m.append('. '+({grouper:'Groupers',wrasse:'Wrasses or parrotfishes'}[p.groups.length>1?'':p.groups[0]]||'Groupers and wrasses')+' named in the abstract');if(p.members.length)li.append(m);return li}
+function list(){const ps=matches(),by=new Map(),box=$('list');ps.forEach(p=>{const y=String(p.year||NONE);by.has(y)?by.get(y).push(p):by.set(y,[p])});box.textContent='';
+ [...by.keys()].sort((a,b)=>a===NONE?1:b===NONE?-1:b-a).forEach(y=>{const s=el('section'),o=el('ol');by.get(y).forEach(p=>o.append(item(p)));s.append(el('h2','',y),o);box.append(s)});
+ $('count').textContent=ps.length?ps.length+(ps.length===1?' publication':' publications')+(year?' from '+year:''):D.pubs.length?'No publications match. Try fewer words or clear the filters.':'No publications yet.';
+ $('clear').hidden=!(year||$('q').value||$('member').value||$('fish').value)}
+function draw(){plot();list()}
+[...D.members].sort((a,b)=>a.localeCompare(b)).forEach(m=>{const o=el('option','',m);o.value=m;$('member').append(o)});
+['q','member','fish'].forEach(i=>$(i).addEventListener('input',draw));
+$('clear').onclick=()=>{year='';['q','member','fish'].forEach(i=>$(i).value='');draw();$('q').focus()};
+let small=innerWidth<=640;addEventListener('resize',()=>{if(small!==innerWidth<=640){small=!small;plot()}});
+if(D.checked)$('checked').textContent='Last searched on '+fmt(D.checked)+'. The page is checked every month.';
+draw();const pl=document.querySelector('.plot');pl.scrollLeft=pl.scrollWidth;
+</script>
+</body>
+</html>

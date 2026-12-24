@@ -1,0 +1,48 @@
+# Grouper and wrasse publications
+
+A website of publications by members of the IUCN SSC Groupers and Wrasses Specialist Group. It searches for new papers every month, updates itself, and emails members every second month.
+
+## First-time setup
+
+1. **Website.** Settings > Pages > Source: choose **GitHub Actions**. On a free GitHub account the repository must be public.
+2. **OpenAlex key.** Make a free account at openalex.org and copy the key from openalex.org/settings/api.
+3. **Secrets.** Settings > Secrets and variables > Actions > New repository secret. Add:
+
+   | Name | Value |
+   |---|---|
+   | `OPENALEX_API_KEY` | the OpenAlex key |
+   | `CONTACT_EMAIL` | your own address. It receives replies and test emails. It is also given to Crossref as a contact |
+   | `MEMBER_EMAILS` | every member's address. You can paste the list straight from your email program |
+   | `SMTP_HOST` | your mail server, such as `smtp.gmail.com` |
+   | `SMTP_PORT` | usually `587` |
+   | `SMTP_USER` | the sending account |
+   | `SMTP_PASSWORD` | its password. Gmail needs an app password |
+   | `SMTP_FROM` | only if the sender differs from `SMTP_USER` |
+
+4. **Approval before each email.** Settings > Environments > New environment, named `member-email`. Tick **Required reviewers** and add yourself. Do this before step 6, or emails go out without asking.
+5. **Try it.** Actions > Update publications > Run workflow, with email set to **test**. Only `CONTACT_EMAIL` gets the message.
+6. **Turn emails on.** Settings > Secrets and variables > Actions > Variables > New variable: `EMAIL_ENABLED` = `true`.
+
+Never put email addresses in a file here: everyone can read a public repository.
+
+## Everyday use
+
+**Add a member.** Edit `data/members.csv`. Only `name` is required, but add an ORCID or OpenAlex ID if you can: it finds far more papers. Separate other published names with `|`. Put `yes` under `common_name` if many researchers share the name, so matches by name alone wait for you.
+
+**Check doubtful papers.** Edit `data/decisions.csv` and put `yes` or `no` under `decision`. The site updates when you save.
+
+**Add a missing paper.** Add a row to `data/decisions.csv` with its DOI and `yes`.
+
+**Remove a wrong paper.** Add a row with its DOI and `no`.
+
+**Approve an email.** GitHub notifies you. Open the run, read the list under "Papers in the next email", then Review deployments > Approve.
+
+**Change the email months.** Edit `digest_months` in `config.json`.
+
+**Change which fish count.** Edit the word lists in `scripts/topics.py`.
+
+## Limits
+
+- Papers without a DOI are not found.
+- A paper is listed automatically only if its title or abstract names a grouper, wrasse or parrotfish. Some publishers do not share abstracts, so those papers can still be missed.
+- If a search source fails, the site keeps its list and tries again next month.
