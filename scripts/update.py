@@ -5,6 +5,7 @@ for a person to mark yes or no.
 """
 import datetime as dt, difflib, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from common import *
+import tags
 import topics
 
 TODAY = dt.date.today().isoformat()
@@ -65,7 +66,7 @@ def from_crossref(w):
         "authors": [{"name": " ".join(x for x in (a.get("given"), a.get("family")) if x) or a.get("name", ""),
                      "given": a.get("given") or "", "family": a.get("family") or "",
                      "orcid": (a.get("ORCID") or "")[-19:], "oa": ""} for a in w.get("author") or []],
-        "abstract": tidy(w.get("abstract")), "oa_url": ""}
+        "abstract": tidy(w.get("abstract")), "oa_url": "", "keywords": []}
 
 
 def from_openalex(w):
@@ -82,7 +83,8 @@ def from_openalex(w):
     return {"doi": clean_doi(w.get("doi")), "title": tidy(w.get("title")), "year": w.get("publication_year"),
             "date": w.get("publication_date") or "", "type": typ, "journal": src.get("display_name") or "",
             "volume": b.get("volume") or "", "issue": b.get("issue") or "", "pages": pages, "authors": authors,
-            "abstract": " ".join(t for _, t in words), "oa_url": (w.get("open_access") or {}).get("oa_url") or ""}
+            "abstract": " ".join(t for _, t in words),
+            "keywords": [k["display_name"] for k in w.get("keywords") or [] if k.get("display_name")][:8], "oa_url": (w.get("open_access") or {}).get("oa_url") or ""}
 
 
 def from_europepmc(w):
@@ -101,6 +103,7 @@ def from_europepmc(w):
             "journal": (j.get("journal") or {}).get("title") or "", "volume": j.get("volume") or "",
             "issue": j.get("issue") or "", "pages": w.get("pageInfo") or "", "authors": authors,
             "abstract": tidy(w.get("abstractText")),
+            "keywords": [tidy(k) for k in (w.get("keywordList") or {}).get("keyword") or []][:12],
             "oa_url": f"https://europepmc.org/article/PMC/{w['pmcid']}" if w.get("isOpenAccess") == "Y" and w.get("pmcid") else ""}
 
 
@@ -157,7 +160,7 @@ def openalex(member, since):
         while cursor:
             d = get("https://api.openalex.org/works", {
                 "filter": f + date, "per_page": 100, "cursor": cursor, "api_key": OA_KEY,
-                "select": "doi,title,publication_year,publication_date,type,primary_location,open_access,biblio,authorships,abstract_inverted_index"})
+                "select": "doi,title,publication_year,publication_date,type,primary_location,open_access,biblio,authorships,keywords,abstract_inverted_index"})
             out += d["results"]
             cursor = (d.get("meta") or {}).get("next_cursor") if d["results"] else None
     return [from_openalex(w) for w in out if w.get("doi")]
@@ -270,6 +273,8 @@ def record(p, members, trusted=False):
     r["members"] = [m["name"] for m in members if match(p, m) in (("id", "sure", "maybe") if trusted else ("id", "sure"))]
     in_title = topics.groups(plain(p["title"]))
     r["groups"] = in_title or topics.groups(text)
+    r["keywords"] = p["keywords"]
+    r.update(tags.tag(plain(p["title"]), p["abstract"], p["keywords"]))
     r["abstract_only"] = bool(r["groups"]) and not in_title
     return r
 
@@ -319,6 +324,7 @@ def main():
                     if old:                 # join what the two sources know
                         old["abstract"] = old["abstract"] or p["abstract"]
                         old["oa_url"] = old["oa_url"] or p["oa_url"]
+                        old["keywords"] = old["keywords"] or p["keywords"]
                         if len(p["authors"]) == len(old["authors"]):
                             for a, b in zip(old["authors"], p["authors"]):
                                 a["orcid"], a["oa"] = a["orcid"] or b["orcid"], a["oa"] or b["oa"]
@@ -351,6 +357,8 @@ def main():
             new["members"] = list(dict.fromkeys(pubs[doi]["members"] + new["members"]))
             if not new["groups"]:           # the abstract was not available this time
                 new["groups"], new["abstract_only"] = pubs[doi]["groups"], pubs[doi].get("abstract_only", False)
+            for k in ("keywords", "species", "subjects", "places"):
+                new[k] = list(dict.fromkeys(new[k] + pubs[doi].get(k, [])))
             pubs[doi] = {**new, **keep}
             continue
         verdicts = [v for v in (judge(p, m) for m in members) if v]

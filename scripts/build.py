@@ -2,8 +2,28 @@
 import datetime as dt, html, json, shutil
 from email.utils import format_datetime
 from common import *
+import tags
 
 OUT = ROOT / "_site"
+
+
+PAGES = [("index.html", "./", "Publications"), ("highlights.html", "highlights.html", "Highlights"),
+         ("members.html", "members.html", "Find a member")]
+
+
+def embed(obj):
+    return json.dumps(obj, ensure_ascii=False).replace("<", "\\u003c").replace("\u2028", "").replace("\u2029", "")
+
+
+def write_page(name, data, cfg, save_as=None):
+    nav = "<nav aria-label=\"Site\">" + "".join(
+        f'<a href="{href}"{" aria-current=page" if f == (save_as or name) else ""}>{label}</a>' for f, href, label in PAGES) + "</nav>"
+    page = (ROOT / "site" / name).read_text("utf-8")
+    for key, value in (("css", (ROOT / "site/base.css").read_text("utf-8")), ("nav", nav),
+                       ("site_title", html.escape(cfg["site_title"])), ("group_name", html.escape(cfg["group_name"])),
+                       ("robots", '<meta name="robots" content="noindex">' if save_as else ""), ("data", data)):
+        page = page.replace("{{" + key + "}}", value)
+    (OUT / (save_as or name)).write_text(page, "utf-8")
 
 
 def main():
@@ -12,14 +32,28 @@ def main():
     shown = [{k: p[k] for k in ("doi", "title", "year", "type", "journal", "volume", "issue", "pages",
                                 "authors", "members", "groups", "oa_url", "added", "abstract_only")} for p in pubs]
     names = [r["name"] for r in read_csv(MEMBERS) if r.get("name")]
-    data = json.dumps({"pubs": shown, "members": names, "checked": state.get("last_checked", "")},
-                      ensure_ascii=False).replace("<", "\\u003c").replace("\u2028", "").replace("\u2029", "")
-    page = (ROOT / "site/index.html").read_text("utf-8")
-    for key in ("site_title", "group_name"):
-        page = page.replace("{{" + key + "}}", html.escape(cfg[key]))
+    data = embed({"pubs": shown, "members": names, "checked": state.get("last_checked", "")})
     shutil.rmtree(OUT, ignore_errors=True)
     OUT.mkdir()
-    (OUT / "index.html").write_text(page.replace("{{data}}", data), "utf-8")
+    write_page("index.html", data, cfg)
+
+    lite = [{k: p.get(k, []) for k in ("doi", "title", "year", "members", "species", "subjects", "places", "keywords")} for p in pubs]
+    people = [{"name": r["name"], "orcid": r.get("orcid", "")} for r in read_csv(MEMBERS) if r.get("name")]
+    write_page("members.html", embed({"pubs": lite, "people": people, "common": tags.COMMON}), cfg)
+
+    by_doi = {p["doi"]: p for p in pubs}
+    cards = []
+    for h in load_json(ROOT / "data/highlights.json", []):
+        p = by_doi.get(h["doi"])
+        if p:                               # a paper taken off the list takes its highlight with it
+            cards.append({**h, **{k: p[k] for k in ("title", "year", "journal", "authors", "members")}})
+        else:
+            print(f"::warning::Highlight skipped, paper not listed: {h['doi']}")
+    # drafts go only on the unlisted review page, never on the public one
+    ready = [c for c in cards if c["status"] == "confirmed"]
+    common = {"repo": cfg.get("repository", ""), "email": cfg.get("confirm_email", ""), "waiting": len(cards) - len(ready)}
+    write_page("highlights.html", embed({**common, "cards": ready, "review": False}), cfg)
+    write_page("highlights.html", embed({**common, "cards": [c for c in cards if c not in ready], "review": True}), cfg, "review.html")
 
     items = ""
     for p in sorted(pubs, key=lambda p: (p["added"], p["date"]), reverse=True)[:50]:

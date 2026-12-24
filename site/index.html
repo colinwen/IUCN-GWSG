@@ -6,52 +6,11 @@
 <title>{{site_title}} | {{group_name}}</title>
 <meta name="description" content="Publications on groupers and wrasses by members of the {{group_name}}.">
 <link rel="alternate" type="application/rss+xml" title="{{site_title}}" href="feed.xml">
-<style>
-:root{--water:#eaf2f3;--ink:#10343c;--soft:#47636a;--line:#b9cfd2;--trout:#b3372b;--wrasse:#0b7d74;--paper:#fff}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.55 Seravek,"Gill Sans Nova",Ubuntu,Calibri,"Source Sans Pro","Segoe UI",sans-serif}
-.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
-a{color:inherit;text-decoration-color:var(--line);text-underline-offset:.18em}
-a:hover{text-decoration-color:currentColor}
-:focus-visible{outline:3px solid var(--wrasse);outline-offset:2px}
-header{background:var(--water);padding:2.5rem 0 1.25rem}
-h1{font-size:clamp(2.1rem,5.6vw,3.5rem);line-height:1.04;letter-spacing:-.02em;font-weight:600;margin:.4rem 0 .7rem}
-header p{margin:0;max-width:62ch}
-.group{color:var(--soft)}
-.plot{margin-top:2rem;overflow-x:auto;padding:4px 4px 0}
-.years{display:flex;align-items:flex-end;gap:2px;min-width:100%;width:max-content}
-.yr{flex:1 0 18px;min-width:18px;background:none;border:0;border-radius:4px;padding:0 0 .2rem;font:inherit;color:inherit;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:var(--h)}
-button.yr{cursor:pointer}
-button.yr:hover,.yr[aria-pressed=true]{background:#cfe1e3}
-.stack{display:flex;flex-direction:column-reverse;align-items:center;gap:var(--gap)}
-.mark{display:block;width:var(--m);height:var(--m);background:var(--trout);border-radius:50%}
-.mark.wrasse{background:var(--wrasse);border-radius:1px;width:calc(var(--m)*1.35);height:calc(var(--m)*.6);margin:calc(var(--m)*.2) 0}
-.mark.both{background:linear-gradient(90deg,var(--trout) 50%,var(--wrasse) 50%)}
-.lab{height:1.5rem;margin-top:.35rem;font-size:.8125rem;color:var(--soft);white-space:nowrap;width:0;display:flex;justify-content:center}
-.key{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;font-size:.9375rem;color:var(--soft);margin-top:.6rem}
-.key span{display:inline-flex;align-items:center;gap:.5rem;--m:11px}
-.tools{display:grid;grid-template-columns:2fr 1.3fr 1.3fr;gap:1rem;padding:1.5rem 0 1rem}
-label{display:block;font-size:.9375rem;color:var(--soft)}
-input,select{width:100%;font:inherit;color:var(--ink);background:var(--paper);border:1px solid #7f9ca1;border-radius:3px;padding:.55rem .6rem;margin-top:.2rem;height:2.9rem}
-.status{display:flex;flex-wrap:wrap;gap:.25rem 1rem;align-items:baseline;margin:0;padding-bottom:.6rem}
-.clear{font:inherit;background:none;border:0;padding:0;color:var(--wrasse);text-decoration:underline;cursor:pointer}
-section{display:grid;grid-template-columns:7rem minmax(0,1fr);border-top:1px solid var(--line);padding:1.4rem 0}
-h2{font-size:1.6rem;line-height:1.2;font-weight:600;margin:0}
-ol{list-style:none;margin:0;padding:0}
-li,h3,.tools>*{min-width:0;overflow-wrap:anywhere}li{padding:0 0 1.35rem 1.35rem;position:relative;max-width:76ch}
-li>.mark{--m:10px;position:absolute;left:0;top:.5rem}
-li>.mark.wrasse{left:-2px}
-h3{font-size:1.125rem;line-height:1.35;font-weight:600;margin:0}
-li p{margin:.15rem 0 0;color:var(--soft)}
-li b{color:var(--ink);font-weight:600}
-.new{font-weight:600;color:var(--trout)}
-footer{background:var(--ink);color:#e3eef0;margin-top:2rem;padding:2rem 0}
-footer p{margin:0 0 .5rem;max-width:70ch}
-@media(max-width:640px){.tools{grid-template-columns:minmax(0,1fr);gap:.7rem}section{grid-template-columns:minmax(0,1fr);gap:.8rem}}
-</style>
+<style>{{css}}</style>
 </head>
 <body>
 <header><div class="wrap">
+{{nav}}
 <p class="group">{{group_name}}</p>
 <h1>{{site_title}}</h1>
 <p>Research by the group’s members. Each mark is one publication. Select a year to see its papers.</p>

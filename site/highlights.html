@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{robots}}
+<title>Research highlights | {{group_name}}</title>
+<meta name="description" content="Short summaries of recent grouper and wrasse papers by members of the {{group_name}}.">
+<style>{{css}}
+.card{display:grid;grid-template-columns:minmax(0,27rem) minmax(0,1fr);gap:2.5rem;border-top:1px solid var(--line);padding:2rem 0}
+.card:first-child{border-top:0}
+.card svg{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.card h2{font-size:1.5rem;margin:0 0 .6rem}.card p{margin:0 0 .8rem;max-width:62ch}
+.state{font-weight:600;color:var(--trout)}.state.ok{color:var(--wrasse)}
+.soft{color:var(--soft)}.row{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.1rem 0 0}
+.ask{border-left:4px solid var(--trout);padding-left:.9rem}
+.panel{background:var(--water);padding:1.1rem;margin-top:1rem;border-radius:3px}
+textarea{width:100%;min-height:11rem;font:inherit;color:var(--ink);border:1px solid #7f9ca1;border-radius:3px;padding:.6rem;margin:.3rem 0 .2rem;resize:vertical}
+#note{padding:1.5rem 0 0;max-width:68ch;margin:0}
+@media(max-width:800px){.card{grid-template-columns:minmax(0,1fr);gap:1.2rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+{{nav}}
+<p class="group">{{group_name}}</p>
+<h1>Research highlights</h1>
+<p>Recent papers by the group’s members, in brief.</p>
+</div></header>
+<main class="wrap"><p id="note"></p><div id="list"></div></main>
+<footer><div class="wrap"><p>Summaries are drafted with AI from the published paper, then checked by an author before they appear here.</p></div></footer>
+<script type="application/json" id="data">{{data}}</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
+const review=D.review,C={water:'#eaf2f3',ink:'#10343c',soft:'#47636a',line:'#b9cfd2',trout:'#b3372b',wrasse:'#0b7d74'};
+const FONT='Seravek,"Gill Sans Nova",Ubuntu,Calibri,"Source Sans Pro","Segoe UI",sans-serif';
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const s=(t,a,x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;return e};
+const pen=document.createElement('canvas').getContext('2d');
+function wrap(t,w,size,weight){pen.font=(weight||400)+' '+size+'px '+FONT;const out=[];let l='';t.split(' ').forEach(x=>{const n=l?l+' '+x:x;if(pen.measureText(n).width>w&&l){out.push(l);l=x}else l=n});out.push(l);return out}
+function put(g,t,x,y,w,size,o){o=o||{};const L=wrap(t,w,size,o.b),lh=size*(o.lh||1.3);L.forEach((l,i)=>g.append(s('text',{x,y:y+size+i*lh,'font-size':size,'font-weight':o.b||400,fill:o.c||C.ink},l)));return y+L.length*lh}
+const names=a=>a.length>3?a[0]+' et al.':a.length===3?a[0]+', '+a[1]+' and '+a[2]:a.join(' and ');
+const plain=t=>t.replace(/<\/?i>/g,'');
+function poster(h){const W=1080,H=1350,m=80,g=s('svg',{xmlns:NS,viewBox:'0 0 '+W+' '+H,width:W,height:H,'font-family':FONT,role:'img','aria-label':h.headline+'. '+h.message});
+ g.append(s('rect',{width:W,height:H,fill:'#fff'}));
+ const L=wrap(h.headline,W-2*m,66,600),top=150+L.length*74+36;g.append(s('rect',{width:W,height:top,fill:C.water}));
+ put(g,'Groupers and Wrasses Specialist Group',m,58,800,28,{c:C.soft});
+ if(h.status!=='confirmed')g.append(s('text',{x:W-m,y:86,'text-anchor':'end','font-size':28,'font-weight':600,fill:C.trout},'Draft'));
+ put(g,h.headline,m,118,W-2*m,66,{b:600,lh:74/66});
+ let y=put(g,h.message,m,top+34,W-2*m,34,{lh:1.38})+38;
+ const foot=1350-120,mean=wrap(h.meaning,W-2*m,34).length*47,cav=wrap(h.caveat,W-2*m,26).length*35,end=foot-mean-cav-44,room=end-y;
+ y=put(g,h.chart.title,m,y,W-2*m,28,{b:600})+16;
+ if(h.chart.type==='bars'){const n=h.chart.bars.length,max=Math.max(...h.chart.bars.map(b=>b[1])),step=(end-30-y)/n,bh=Math.min(70,step-52);
+  h.chart.bars.forEach(([l,v],i)=>{const yy=y+i*step;g.append(s('text',{x:m,y:yy+30,'font-size':30,fill:C.ink},l));const w=(W-2*m-130)*v/max;g.append(s('rect',{x:m,y:yy+44,width:w,height:bh,fill:i?C.wrasse:C.trout}));g.append(s('text',{x:m+w+18,y:yy+44+bh/2+15,'font-size':42,'font-weight':600,fill:C.ink},String(v)))})}
+ else{const n=h.chart.total,cols=n>90?20:22,rows=Math.ceil(n/cols),sx=(W-2*m)/cols,sy=Math.min(sx,(end-y-86)/rows),r=Math.min(sx,sy)*.34;
+  for(let i=0;i<n;i++){const f=i<h.chart.filled;g.append(s('circle',{cx:m+sx/2+(i%cols)*sx,cy:y+sy/2+Math.floor(i/cols)*sy,r,fill:f?C.trout:C.line}))}
+  g.append(s('text',{x:m,y:y+rows*sy+48,'font-size':42,'font-weight':600,fill:C.trout},h.chart.label))}
+ let z=put(g,h.meaning,m,end,W-2*m,34,{lh:47/34});put(g,h.caveat,m,z+14,W-2*m,26,{c:C.soft,lh:35/26});
+ g.append(s('rect',{y:foot+14,width:W,height:H-foot-14,fill:C.ink}));
+ g.append(s('text',{x:m,y:foot+58,'font-size':25,fill:'#fff'},wrap(names(h.authors)+' ('+h.year+'). '+h.journal,W-2*m,25)[0]));
+ g.append(s('text',{x:m,y:foot+94,'font-size':25,fill:'#cfe1e3'},'doi.org/'+h.doi));return g}
+function save(g,h){const u=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(g)],{type:'image/svg+xml'})),i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=1080;c.height=1350;c.getContext('2d').drawImage(i,0,0,1080,1350);URL.revokeObjectURL(u);c.toBlob(b=>{const a=el('a');a.href=URL.createObjectURL(b);a.download=(h.status==='confirmed'?'':'draft-')+h.doi.replace(/[^\w]+/g,'-')+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)})};i.src=u}
+async function copy(t,b,area){let ok=true;try{await navigator.clipboard.writeText(t)}catch(e){area.select();ok=document.execCommand('copy')}const old=b.dataset.t||(b.dataset.t=b.textContent);b.textContent=ok?'Copied':'Select the text and copy it';setTimeout(()=>b.textContent=old,2500)}
+function check(h,box){const r=el('div','row'),p=el('div');
+ const open=ok=>{p.textContent='';const d=el('div','panel'),l=el('label','',ok?'Your confirmation. Add your name.':'What should change? Add your name.'),t=el('textarea');
+  t.value=(ok?'I am an author of this paper. The highlight is accurate and does not overstate our results.':'I am an author of this paper. Please change the highlight as follows:\n\n')+'\n\nName: \n\nHighlight: '+h.headline+'\nPaper: https://doi.org/'+h.doi+(h.question?'\nAnswer to the question about the numbers: ':'');l.append(t);d.append(l);
+  const q=el('div','row'),subject=(ok?'Confirmed: ':'Change needed: ')+h.headline;
+  if(D.email){const a=el('a','btn','Send by email');a.onclick=()=>a.href='mailto:'+D.email+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(t.value);a.href='mailto:'+D.email;q.append(a)}
+  const c=el('button','btn'+(D.email?' quiet':''),'Copy text for an email');c.type='button';c.onclick=()=>copy(subject+'\n\n'+t.value,c,t);q.append(c);
+  if(D.repo){const a=el('a','btn quiet','Send with a GitHub account');a.target='_blank';a.rel='noopener';const set=()=>a.href='https://github.com/'+D.repo+'/issues/new?title='+encodeURIComponent(subject)+'&body='+encodeURIComponent(t.value);t.addEventListener('input',set);set();q.append(a)}
+  d.append(q);if(D.repo)d.append(el('p','soft','Anything sent through GitHub is public.'));d.lastChild.style.margin='.8rem 0 0';p.append(d);t.focus();const at=t.value.indexOf('Name: ')+6;t.setSelectionRange(at,at);t.scrollTop=0};
+ [['Confirm this summary',1,''],['Suggest a change',0,' quiet']].forEach(([x,ok,c])=>{const b=el('button','btn'+c,x);b.type='button';b.onclick=()=>open(ok);r.append(b)});box.append(r,p)}
+function card(h){const a=el('article','card'),g=poster(h),l=el('div'),r=el('div'),ok=h.status==='confirmed';l.append(g);
+ r.append(el('p','state'+(ok?' ok':''),ok?'Checked by '+(h.confirmed_by||'an author'):'Draft, not yet checked by an author'),el('h2','',h.headline));
+ if(!ok)r.append(el('p','','If you are an author, please check that the text and numbers on the graphic are right and not overstated.'));
+ if(!ok&&h.question)r.append(el('p','ask','Question for the authors: '+h.question));
+ const p=el('p'),k=el('a','',plain(h.title));k.href='https://doi.org/'+encodeURI(h.doi);p.append(k);r.append(p);
+ r.append(el('p','soft',(h.members.length>1?'Members: ':'Member: ')+h.members.join(', ')));
+ if(!ok)r.append(el('p','soft','Written from the '+(h.basis==='full text'?'full paper.':'abstract only.')));
+ if(!ok)check(h,r);const w=el('div','row'),b=el('button','btn quiet',ok?'Download image':'Download draft image');b.type='button';b.onclick=()=>save(g,h);w.append(b);r.append(w);a.append(l,r);return a}
+const show=D.cards.filter(h=>review||h.status==='confirmed'),wait=D.waiting;
+if(review)$('note').textContent='Review page for authors. Drafts appear on the public Highlights page only after an author confirms them.';
+else if(!show.length)$('note').textContent=wait?'The first highlights are being checked by their authors and will appear here once confirmed.':'No highlights yet.';else $('note').remove();
+show.forEach(h=>$('list').append(card(h)));
+</script>
+</body>
+</html>

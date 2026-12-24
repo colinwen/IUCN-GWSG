@@ -1,0 +1,88 @@
+[
+ {
+  "doi": "10.1016/j.rsma.2026.105781",
+  "status": "draft",
+  "confirmed_by": "",
+  "headline": "A bay in the Azores may be a nursery for young dusky groupers",
+  "message": "Underwater surveys recorded 192 juvenile dusky groupers in Baía do Fanal, Terceira, over 29 days from May to July 2025. More were seen around a pontoon than on the natural reef.",
+  "chart": {
+   "type": "bars",
+   "title": "Average number of juveniles per survey",
+   "bars": [
+    [
+     "Around the pontoon",
+     5.1
+    ],
+    [
+     "Natural volcanic reef",
+     2.1
+    ]
+   ]
+  },
+  "meaning": "The new Azores marine protected area network lies entirely offshore. The authors suggest also protecting coastal areas used by juveniles.",
+  "caveat": "Preliminary results from one bay.",
+  "basis": "abstract",
+  "question": ""
+ },
+ {
+  "doi": "10.1071/pc25076",
+  "status": "draft",
+  "confirmed_by": "",
+  "headline": "Key nursery areas for Penghu reef fish extend beyond no-take zones",
+  "message": "Video surveys around four southern Penghu islands covered groupers, parrotfishes and snappers. Average fish density fell by 50% from 2013 to 2015, and juveniles mainly used algae-dominated habitats.",
+  "chart": {
+   "type": "bars",
+   "title": "Average fish density, with 2013 set at 100",
+   "bars": [
+    [
+     "2013",
+     100
+    ],
+    [
+     "2015",
+     50
+    ]
+   ]
+  },
+  "meaning": "The authors recommend extending no-take areas to cover abundance hotspots and protecting nursery habitat.",
+  "caveat": "The decline covers 2013 to 2015 only. Nursery areas are mapped with a model.",
+  "basis": "abstract",
+  "question": ""
+ },
+ {
+  "doi": "10.1016/j.ocecoaman.2025.108065",
+  "status": "draft",
+  "confirmed_by": "",
+  "headline": "Fishery management rarely protects groupers effectively",
+  "message": "Specialists scored fishery management for 50 grouper species, including almost all threatened ones. Only about 2% of the scores rated it highly or very effective.",
+  "chart": {
+   "type": "dots",
+   "title": "Scores rating management highly or very effective",
+   "total": 100,
+   "filled": 2,
+   "label": "about 2 in 100"
+  },
+  "meaning": "The authors call for less fishing effort, regular monitoring, and more protection for species that gather to spawn.",
+  "caveat": "Scores are expert judgement. Data Deficient species were not included.",
+  "basis": "full text",
+  "question": "The abstract says 2% of species, while the results say 1.6% of scores. Is “about 2% of the scores” correct?"
+ },
+ {
+  "doi": "10.1002/edn3.70264",
+  "status": "draft",
+  "confirmed_by": "",
+  "headline": "A water test picks up traces of the endangered Hong Kong grouper",
+  "message": "Researchers developed a DNA test for the Hong Kong grouper, Epinephelus akaara. It gave a positive result for 6 of 88 water filters, from 4 of the 11 Hong Kong sites sampled.",
+  "chart": {
+   "type": "dots",
+   "title": "Water filters with a positive result",
+   "total": 88,
+   "filled": 6,
+   "label": "6 of 88"
+  },
+  "meaning": "The authors see the test as a promising way to fill gaps in what is known about this species.",
+  "caveat": "All six results were below the test’s detection limit, so read them with caution.",
+  "basis": "abstract",
+  "question": ""
+ }
+]

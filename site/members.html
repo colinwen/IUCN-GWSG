@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find a member | {{group_name}}</title>
+<meta name="description" content="Find members of the {{group_name}} by the fish, subjects and places in their papers.">
+<style>{{css}}
+.tools{grid-template-columns:repeat(4,1fr)}
+article{border-top:1px solid var(--line);padding:1.4rem 0;display:grid;grid-template-columns:15rem minmax(0,1fr);gap:.5rem 2rem}
+article h2{font-size:1.25rem;overflow-wrap:anywhere}
+article .meta{margin:.25rem 0 0;color:var(--soft);font-size:.9375rem}
+dl{margin:0;display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:.35rem 1rem}
+dt{color:var(--soft)}dd{margin:0}
+.tag{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:.18em}
+.tag:hover{text-decoration-color:currentColor}.tag small{font-size:.8125rem;color:var(--soft)}
+details{margin-top:.8rem}summary{cursor:pointer;color:var(--wrasse)}details ul{margin:.5rem 0 0;padding-left:1.1rem}details li{padding:0 0 .35rem;position:static}
+@media(max-width:860px){.tools{grid-template-columns:1fr 1fr}article{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.tools{grid-template-columns:minmax(0,1fr)}dl{grid-template-columns:minmax(0,1fr);gap:0}dd{margin-bottom:.5rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+{{nav}}
+<p class="group">{{group_name}}</p>
+<h1>Find a member</h1>
+<p>See who works on a fish, subject or place, based on the papers listed on this site.</p>
+</div></header>
+<main class="wrap">
+<div class="tools">
+<label>Name or word<input id="q" type="search" autocomplete="off"></label>
+<label>Fish<select id="species"><option value="">Any fish</option></select></label>
+<label>Subject<select id="subjects"><option value="">Any subject</option></select></label>
+<label>Place<select id="places"><option value="">Any place</option></select></label>
+</div>
+<p class="status"><span id="count" role="status"></span><button class="clear" id="clear" hidden>Clear filters</button></p>
+<div id="list"></div>
+</main>
+<footer><div class="wrap">
+<p>Fish, subjects and places are picked out automatically from titles, abstracts and keywords. Some papers have no public abstract, so a member’s work may be wider than shown here.</p>
+<p>“Similar work” compares these papers only. Members may already work together in other ways.</p>
+</div></footer>
+<script type="application/json" id="data">{{data}}</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),F=['species','subjects','places'];
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const norm=s=>s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),bare=s=>s.replace(/<\/?i>/g,'');
+const nice=(f,v)=>f==='species'&&D.common[v]?D.common[v]:v;
+const tally=(ps,f)=>{const c=new Map();ps.forEach(p=>p[f].forEach(v=>c.set(v,(c.get(v)||0)+1)));return [...c].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))};
+D.pubs.forEach(p=>{p.text=norm([bare(p.title),...F.flatMap(f=>p[f]),...p.species.map(s=>D.common[s]||''),...p.keywords].join(' '))});
+const people=D.people.map(m=>{const ps=D.pubs.filter(p=>p.members.includes(m.name));return {...m,ps,n:norm(m.name),tags:Object.fromEntries(F.map(f=>[f,tally(ps,f)]))}});
+// rarer shared tags say more about similar work
+const spread={};people.forEach(m=>F.forEach(f=>m.tags[f].forEach(([v])=>spread[f+v]=(spread[f+v]||0)+1)));
+const weight=(f,v)=>Math.log(people.length/spread[f+v])*({species:1.6,subjects:1,places:1.2})[f];
+people.forEach(m=>{m.near=people.filter(o=>o!==m&&o.ps.length).map(o=>{const shared=F.flatMap(f=>{const s=new Set(o.tags[f].map(t=>t[0]));return m.tags[f].filter(t=>s.has(t[0])).map(([v])=>({f,v,w:weight(f,v)}))}).sort((a,b)=>b.w-a.w);
+ const size=Math.sqrt(F.reduce((n,f)=>n+o.tags[f].length,0)+4);
+ return {o,shared,score:shared.slice(0,6).reduce((n,s)=>n+s.w,0)/size,joint:m.ps.filter(p=>p.members.includes(o.name)).length}}).filter(x=>x.shared.length>1).sort((a,b)=>b.score-a.score).slice(0,3)});
+function choose(f,v){$(f).value=v;draw();scrollTo({top:document.querySelector('.tools').offsetTop-8});$(f).focus({preventScroll:true})}
+function tagList(m,f,max){const d=el('dd');m.tags[f].slice(0,max).forEach(([v,n],i)=>{if(i)d.append(', ');const b=el('button','tag',nice(f,v));b.type='button';if(n>1)b.append(' ',el('small','','('+n+')'));b.onclick=()=>choose(f,v);d.append(b)});if(m.tags[f].length>max)d.append(' and '+(m.tags[f].length-max)+' more');return d}
+function card(m,hits){const a=el('article'),l=el('div');l.append(el('h2','',m.name));const t=el('p','meta',m.ps.length+(m.ps.length===1?' paper':' papers')+' listed');
+ if(m.orcid){t.append(el('br'));const o=el('a','','ORCID record');o.href='https://orcid.org/'+m.orcid;t.append(o)}l.append(t);a.append(l);
+ const r=el('div'),d=el('dl');if(!m.ps.length){r.append(el('p','meta','No papers found yet.'));a.append(r);return a}
+ [['species','Fish',5],['subjects','Subjects',5],['places','Places',4]].forEach(([f,n,x])=>{if(m.tags[f].length)d.append(el('dt','',n),tagList(m,f,x))});
+ if(m.near.length){const dd=el('dd');m.near.forEach((x,i)=>{if(i)dd.append(el('br'));const b=el('button','tag',x.o.name);b.type='button';b.onclick=()=>{reset();$('q').value=x.o.name;draw();scrollTo({top:document.querySelector('.tools').offsetTop-8})};
+  dd.append(b,': '+x.shared.slice(0,3).map(s=>nice(s.f,s.v)).join(', ')+(x.joint?'. '+x.joint+(x.joint===1?' paper together':' papers together'):''))});d.append(el('dt','','Similar work'),dd)}
+ r.append(d);const e=el('details'),u=el('ul');e.append(el('summary','',hits.length===m.ps.length?'Show papers':'Show '+hits.length+(hits.length===1?' matching paper':' matching papers')),u);
+ hits.forEach(p=>{const li=el('li'),k=el('a','',bare(p.title));k.href='https://doi.org/'+encodeURI(p.doi);li.append(k,p.year&&!Array.isArray(p.year)?' ('+p.year+')':'');u.append(li)});r.append(e);a.append(r);return a}
+function reset(){['q',...F].forEach(i=>$(i).value='')}
+function draw(){const q=norm($('q').value).split(/\s+/).filter(Boolean),on=F.filter(f=>$(f).value),box=$('list');box.textContent='';
+ const out=people.map(m=>{const byName=q.length&&q.every(w=>m.n.includes(w));return {m,hits:m.ps.filter(p=>on.every(f=>p[f].includes($(f).value))&&(byName||q.every(w=>p.text.includes(w)))),byName}}).filter(x=>x.hits.length||(!on.length&&(!q.length||x.byName)));
+ out.sort((a,b)=>on.length||q.length?b.hits.length-a.hits.length||a.m.name.localeCompare(b.m.name):a.m.name.localeCompare(b.m.name));out.forEach(x=>box.append(card(x.m,x.hits)));
+ $('count').textContent=out.length?out.length+(out.length===1?' member':' members')+(on.length||q.length?', most matching papers first':''):'No member matches. Try fewer filters.';$('clear').hidden=!(on.length||q.length)}
+F.forEach(f=>{const c=new Map();people.forEach(m=>m.tags[f].forEach(([v])=>c.set(v,(c.get(v)||0)+1)));[...c].sort((a,b)=>nice(f,a[0]).localeCompare(nice(f,b[0]))).forEach(([v,n])=>{const o=el('option','',nice(f,v)+(f==='species'&&D.common[v]?', '+v:'')+' ('+n+')');o.value=v;$(f).append(o)});$(f).addEventListener('input',draw)});
+$('q').addEventListener('input',draw);$('clear').onclick=()=>{reset();draw();$('q').focus()};draw();
+</script>
+</body>
+</html>

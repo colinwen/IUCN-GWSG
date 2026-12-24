@@ -20,6 +20,17 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus marginatus"
+  ],
+  "subjects": [
+   "Marine protected areas",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Azores, Madeira and Cabo Verde"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -60,6 +71,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -91,6 +108,18 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus morio"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Extinction risk",
+   "Reef fish communities"
+  ],
+  "places": [
+   "Brazil"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -118,6 +147,17 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus marginatus"
+  ],
+  "subjects": [
+   "Age and growth",
+   "Movement and tagging"
+  ],
+  "places": [
+   "South Africa"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -147,6 +187,18 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Extinction risk",
+   "Local knowledge and people"
+  ],
+  "places": [
+   "Bahamas"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -174,6 +226,20 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [
+   "Taxonomy",
+   "Morphology",
+   "Biogeography",
+   "Osteology",
+   "Southern Hemisphere",
+   "Integrative Systematics"
+  ],
+  "species": [],
+  "subjects": [
+   "Genetics and eDNA",
+   "New species and taxonomy"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -200,6 +266,15 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Local knowledge and people"
+  ],
+  "places": [
+   "Gulf of Mexico"
   ],
   "abstract_only": true,
   "added": "2026-12-24",
@@ -230,6 +305,19 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus morio"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Fisheries and stock assessment",
+   "Juveniles and nursery habitat",
+   "Reef fish communities"
+  ],
+  "places": [
+   "Gulf of Mexico"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -262,6 +350,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus morio"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment"
+  ],
+  "places": [
+   "Gulf of Mexico"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -288,6 +386,22 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus morio"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction",
+   "Age and growth",
+   "Genetics and eDNA",
+   "Fisheries and stock assessment",
+   "Juveniles and nursery habitat",
+   "Feeding and behaviour"
+  ],
+  "places": [
+   "Gulf of Mexico"
   ],
   "abstract_only": true,
   "added": "2026-12-24",
@@ -319,6 +433,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus morio"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment"
+  ],
+  "places": [
+   "Gulf of Mexico"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -347,6 +471,17 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Lachnolaimus maximus"
+  ],
+  "subjects": [
+   "Age and growth",
+   "Fisheries and stock assessment"
+  ],
+  "places": [
+   "Gulf of Mexico"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -373,6 +508,18 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Marine protected areas",
+   "Reef fish communities",
+   "Local knowledge and people",
+   "Climate and coastal change"
+  ],
+  "places": [
+   "Caribbean",
+   "Gulf of Mexico"
   ],
   "abstract_only": true,
   "added": "2026-12-24",
@@ -405,6 +552,17 @@
    "grouper",
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Cheilinus undulatus"
+  ],
+  "subjects": [
+   "Juveniles and nursery habitat",
+   "Aquaculture"
+  ],
+  "places": [
+   "Malaysia"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -436,6 +594,16 @@
    "grouper",
    "wrasse"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Marine protected areas",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Taiwan"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -461,6 +629,17 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus akaara"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "Feeding and behaviour"
+  ],
+  "places": [
+   "Hong Kong and southern China"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -517,6 +696,13 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Extinction risk"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -545,6 +731,19 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus coioides"
+  ],
+  "subjects": [
+   "Feeding and behaviour",
+   "Reef fish communities",
+   "Aquaculture",
+   "Climate and coastal change"
+  ],
+  "places": [
+   "Taiwan"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -568,6 +767,20 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction",
+   "Fisheries and stock assessment",
+   "Feeding and behaviour",
+   "Local knowledge and people"
+  ],
+  "places": [
+   "Bahamas"
   ],
   "abstract_only": true,
   "added": "2026-12-24",
@@ -603,6 +816,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [],
+  "places": [
+   "Brazil"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -632,6 +853,20 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Decodon erythroleukos",
+   "Decodon pacificus"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "New species and taxonomy",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Japan",
+   "Australia and New Zealand"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -659,6 +894,14 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Fisheries and stock assessment"
+  ],
+  "places": [
+   "Indonesia"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -690,6 +933,21 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus guttatus",
+   "Mycteroperca venenosa"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction",
+   "Fisheries and stock assessment",
+   "Marine protected areas",
+   "Extinction risk"
+  ],
+  "places": [
+   "Gulf of Mexico"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -715,6 +973,18 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Thalassoma newtoni"
+  ],
+  "subjects": [
+   "New species and taxonomy",
+   "Reef fish communities"
+  ],
+  "places": [
+   "Azores, Madeira and Cabo Verde",
+   "West Africa"
   ],
   "abstract_only": true,
   "added": "2026-12-24",
@@ -745,6 +1015,15 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Movement and tagging",
+   "Feeding and behaviour"
+  ],
+  "places": [
+   "Mediterranean"
   ],
   "abstract_only": true,
   "added": "2026-12-24",
@@ -778,6 +1057,23 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [
+   "FISH",
+   "Latin America",
+   "Fisheries",
+   "Goliath Grouper",
+   "Small‐scale Fisheries"
+  ],
+  "species": [
+   "Epinephelus quinquefasciatus"
+  ],
+  "subjects": [
+   "Age and growth",
+   "Fisheries and stock assessment"
+  ],
+  "places": [
+   "Eastern Pacific"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -814,6 +1110,13 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Genetics and eDNA",
+   "Extinction risk"
+  ],
+  "places": [],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -852,7 +1155,15 @@
   ],
   "abstract_only": false,
   "added": "2026-12-24",
-  "emailed": null
+  "emailed": null,
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Local knowledge and people"
+  ],
+  "places": [
+   "Brazil"
+  ]
  },
  {
   "doi": "10.11647/obp.0395.02",
@@ -873,6 +1184,17 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [
+   "Extinction risk",
+   "Local knowledge and people"
+  ],
+  "places": [
+   "Bahamas"
   ],
   "abstract_only": true,
   "added": "2026-12-24",
@@ -903,6 +1225,34 @@
    "grouper",
    "wrasse"
   ],
+  "keywords": [
+   "Endangered species",
+   "Indian ocean",
+   "Coral Reefs",
+   "Arrecifes De Coral",
+   "Marine Parks",
+   "Océano Índico",
+   "Predatory Fishes",
+   "Especie En Peligro",
+   "Peces De Talla Grande",
+   "Peces Depredadores",
+   "Large‐bodied Fishes",
+   "Parques Marinos"
+  ],
+  "species": [
+   "Cheilinus undulatus",
+   "Bolbometopon muricatum",
+   "Epinephelus lanceolatus"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Marine protected areas"
+  ],
+  "places": [
+   "Maldives and Chagos",
+   "East Africa and Seychelles",
+   "Red Sea and Gulf"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -930,6 +1280,29 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [
+   "Conservation",
+   "Reef",
+   "Management",
+   "Pacific",
+   "Coastal",
+   "Aggregations"
+  ],
+  "species": [
+   "Epinephelus polyphekadion",
+   "Epinephelus fuscoguttatus",
+   "Plectropomus areolatus",
+   "Plectropomus leopardus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Fisheries and stock assessment",
+   "Local knowledge and people"
+  ],
+  "places": [
+   "Melanesia"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -954,6 +1327,18 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Extinction risk",
+   "Local knowledge and people"
+  ],
+  "places": [
+   "Bahamas"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -995,6 +1380,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara",
+   "Bodianus rufus",
+   "Lachnolaimus maximus"
+  ],
+  "subjects": [
+   "Feeding and behaviour"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1025,6 +1420,16 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Spawning aggregations"
+  ],
+  "places": [
+   "Brazil"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -1064,6 +1469,23 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "New species and taxonomy",
+   "Juveniles and nursery habitat",
+   "Movement and tagging",
+   "Feeding and behaviour",
+   "Aquaculture",
+   "Contaminants and health"
+  ],
+  "places": [
+   "Brazil",
+   "Florida and southeast US"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1093,6 +1515,17 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus marginatus"
+  ],
+  "subjects": [
+   "Marine protected areas",
+   "Reef fish communities"
+  ],
+  "places": [
+   "Mediterranean"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1118,6 +1551,18 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus fuscoguttatus",
+   "Epinephelus awoara"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "New species and taxonomy",
+   "Feeding and behaviour",
+   "Aquaculture"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1155,6 +1600,15 @@
    "grouper",
    "wrasse"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Extinction risk",
+   "Reef fish communities"
+  ],
+  "places": [
+   "East Africa and Seychelles"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1182,6 +1636,10 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1209,6 +1667,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1245,6 +1709,17 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Scarus ghobban"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Climate and coastal change"
+  ],
+  "places": [
+   "East Africa and Seychelles"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1275,6 +1750,22 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [
+   "Threatened species",
+   "Epinephelidae",
+   "Southwestern Atlantic",
+   "Glmms",
+   "Non-lethal Methodology"
+  ],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Brazil"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1300,6 +1791,18 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Juveniles and nursery habitat",
+   "Local knowledge and people"
+  ],
+  "places": [
+   "Florida and southeast US"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -1330,6 +1833,16 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus morio"
+  ],
+  "subjects": [
+   "Local knowledge and people"
+  ],
+  "places": [
+   "Gulf of Mexico"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -1363,6 +1876,21 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [
+   "Labridae",
+   "Coral Reef Fish",
+   "Whole‐genome Sequencing",
+   "Adaptation To Dietary Toxins",
+   "Scarini"
+  ],
+  "species": [
+   "Cetoscarus ocellatus"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "Feeding and behaviour"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1390,6 +1918,14 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Cirrhilabrus melanomarginatus"
+  ],
+  "subjects": [
+   "Feeding and behaviour"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1413,6 +1949,15 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [],
+  "places": [
+   "Hong Kong and southern China",
+   "Caribbean"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -1446,6 +1991,21 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus marginatus"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction",
+   "Marine protected areas",
+   "Feeding and behaviour",
+   "Aquaculture",
+   "Sound"
+  ],
+  "places": [
+   "Mediterranean"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -1485,6 +2045,24 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [
+   "Marine ecology",
+   "Fisheries",
+   "Mediterranean",
+   "Zooarchaeology",
+   "Paleoproteomics",
+   "Marine Historical Ecology",
+   "Groupers (Epinephelidae)"
+  ],
+  "species": [
+   "Epinephelus aeneus"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment"
+  ],
+  "places": [
+   "Mediterranean"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1509,6 +2087,18 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Paracheilinus amanda"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "New species and taxonomy"
+  ],
+  "places": [
+   "Melanesia",
+   "Australia and New Zealand"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -1551,6 +2141,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1581,6 +2179,19 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Fisheries and stock assessment",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Gulf of Mexico",
+   "Florida and southeast US"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -1614,6 +2225,16 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Cetoscarus ocellatus"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Genetics and eDNA",
+   "Feeding and behaviour"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1643,6 +2264,21 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Juveniles and nursery habitat",
+   "Movement and tagging",
+   "Extinction risk",
+   "Sound"
+  ],
+  "places": [
+   "Caribbean",
+   "Florida and southeast US"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1668,6 +2304,19 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Fisheries and stock assessment",
+   "Juveniles and nursery habitat",
+   "Movement and tagging"
+  ],
+  "places": [
+   "Florida and southeast US"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -1699,6 +2348,25 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [
+   "Epinephelus coioides",
+   "Response Latency",
+   "Fish Behaviour",
+   "Boat Noise",
+   "Aquaculture Noise"
+  ],
+  "species": [
+   "Epinephelus coioides"
+  ],
+  "subjects": [
+   "Juveniles and nursery habitat",
+   "Feeding and behaviour",
+   "Aquaculture",
+   "Climate and coastal change"
+  ],
+  "places": [
+   "Taiwan"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1724,6 +2392,17 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Brazil",
+   "West Africa"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -1751,6 +2430,16 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Genetics and eDNA",
+   "New species and taxonomy"
+  ],
+  "places": [
+   "East Africa and Seychelles",
+   "South Africa"
   ],
   "abstract_only": true,
   "added": "2026-12-24",
@@ -1780,6 +2469,27 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [
+   "Taxonomy",
+   "Biogeography",
+   "Teleostei",
+   "Ichthyology",
+   "Mesophotic Coral Ecosystems"
+  ],
+  "species": [
+   "Terelabrus toretore",
+   "Terelabrus rubrovittatus",
+   "Terelabrus zonalis",
+   "Lachnolaimus maximus"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "New species and taxonomy"
+  ],
+  "places": [
+   "Polynesia and Hawaii",
+   "Australia and New Zealand"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1805,6 +2515,15 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Cheilinus undulatus"
+  ],
+  "subjects": [
+   "Fish trade and CITES",
+   "Aquaculture"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1831,6 +2550,21 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [
+   "Conservation",
+   "Threatened species",
+   "Fishing",
+   "Epinephelus Itajara",
+   "Legislations",
+   "Atlantic Goliath Grouper"
+  ],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [],
+  "places": [
+   "Brazil"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -1867,6 +2601,23 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [
+   "Heavy metals",
+   "bioaccumulation",
+   "Southwestern Atlantic",
+   "Latitudinal Pattern",
+   "Carbon (Δ(13)c) And Nitrogen (Δ(15)n) Stable Isotopes",
+   "Muscle-liver-ovary Tissues"
+  ],
+  "species": [
+   "Epinephelus marginatus"
+  ],
+  "subjects": [
+   "Contaminants and health"
+  ],
+  "places": [
+   "Brazil"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1892,6 +2643,14 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Cheilinus undulatus"
+  ],
+  "subjects": [
+   "Feeding and behaviour"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1915,10 +2674,20 @@
    "Stan K.H. Shea"
   ],
   "members": [
-   "Arthur Chung"
+   "Arthur Chung",
+   "Stanley K. H. Shea"
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "New species and taxonomy",
+   "Marine protected areas"
+  ],
+  "places": [
+   "Hong Kong and southern China"
   ],
   "abstract_only": true,
   "added": "2026-12-24",
@@ -1949,6 +2718,10 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -1980,6 +2753,17 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Sparisoma axillare"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "Marine protected areas"
+  ],
+  "places": [
+   "Brazil"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2010,6 +2794,19 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Marine protected areas",
+   "Extinction risk",
+   "Feeding and behaviour"
+  ],
+  "places": [
+   "Brazil",
+   "Gulf of Mexico"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2036,6 +2833,19 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Scarus iseri",
+   "Sparisoma aurofrenatum",
+   "Sparisoma viride"
+  ],
+  "subjects": [
+   "Reef fish communities",
+   "Local knowledge and people"
+  ],
+  "places": [
+   "Bahamas"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -2064,6 +2874,30 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [
+   "Growth",
+   "Age",
+   "Mortality",
+   "Natural",
+   "Fisheries Management",
+   "Epinephelidae",
+   "Age At Maturity",
+   "Age At Sex Change"
+  ],
+  "species": [
+   "Epinephelus morio",
+   "Mycteroperca bonaci",
+   "Mycteroperca microlepis"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Age and growth",
+   "Fisheries and stock assessment",
+   "Reef fish communities"
+  ],
+  "places": [
+   "Gulf of Mexico"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2090,6 +2924,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus coeruleopunctatus"
+  ],
+  "subjects": [
+   "Marine protected areas"
+  ],
+  "places": [
+   "Red Sea and Gulf"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2115,6 +2959,12 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Lachnolaimus maximus"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2144,6 +2994,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Juveniles and nursery habitat"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2171,6 +3029,17 @@
    "grouper",
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus morio"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Climate and coastal change"
+  ],
+  "places": [
+   "Gulf of Mexico"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2197,6 +3066,27 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [
+   "Management",
+   "Recovery Plan",
+   "Vulnerable Species",
+   "North Brazil Shelf",
+   "Demersal Line Fishery",
+   "Female Individuals"
+  ],
+  "species": [
+   "Mycteroperca bonaci"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Age and growth",
+   "Fisheries and stock assessment",
+   "Extinction risk",
+   "Feeding and behaviour"
+  ],
+  "places": [
+   "Brazil"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -2228,6 +3118,20 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Mycteroperca rubra"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction",
+   "Marine protected areas",
+   "Feeding and behaviour",
+   "Sound"
+  ],
+  "places": [
+   "Mediterranean"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2256,6 +3160,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Feeding and behaviour"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2283,6 +3193,18 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Cephalopholis formosa"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "India and Sri Lanka",
+   "Red Sea and Gulf"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -2313,6 +3235,19 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Cirrhilabrus finifenmaa",
+   "Cirrhilabrus rubrisquamis"
+  ],
+  "subjects": [
+   "New species and taxonomy",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Maldives and Chagos",
+   "East Africa and Seychelles"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2341,6 +3276,16 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Conniella apterygia",
+   "Cirrhilabrus apterygia"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "New species and taxonomy"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2366,6 +3311,19 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Cirrhilabrus solorensis",
+   "Cirrhilabrus aquamarinus",
+   "Cirrhilabrus chaliasi"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "New species and taxonomy"
+  ],
+  "places": [
+   "Indonesia"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -2399,6 +3357,22 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [
+   "Sperm",
+   "Conservation",
+   "Eggs",
+   "Wild Fish",
+   "Reproductive Effects",
+   "Blood Analytes"
+  ],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Contaminants and health"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2430,6 +3404,19 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus marginatus"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Marine protected areas",
+   "Movement and tagging",
+   "Local knowledge and people"
+  ],
+  "places": [
+   "Mediterranean"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2460,6 +3447,19 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus marginatus"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Genetics and eDNA",
+   "Fisheries and stock assessment",
+   "Movement and tagging"
+  ],
+  "places": [
+   "Azores, Madeira and Cabo Verde"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2487,6 +3487,19 @@
   "groups": [
    "grouper",
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Lachnolaimus maximus",
+   "Mycteroperca bonaci",
+   "Mycteroperca microlepis"
+  ],
+  "subjects": [
+   "Age and growth",
+   "Fisheries and stock assessment"
+  ],
+  "places": [
+   "Gulf of Mexico"
   ],
   "abstract_only": true,
   "added": "2026-12-24",
@@ -2517,6 +3530,14 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Scarus iseri"
+  ],
+  "subjects": [
+   "Feeding and behaviour"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2543,6 +3564,17 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Marine protected areas",
+   "Feeding and behaviour",
+   "Reef fish communities"
+  ],
+  "places": [
+   "Taiwan"
   ],
   "abstract_only": true,
   "added": "2026-12-24",
@@ -2573,6 +3605,12 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2598,6 +3636,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Contaminants and health"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2625,6 +3669,14 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Bolbometopon muricatum"
+  ],
+  "subjects": [],
+  "places": [
+   "Philippines"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -2654,6 +3706,18 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Cheilinus undulatus"
+  ],
+  "subjects": [
+   "Fish trade and CITES",
+   "Juveniles and nursery habitat",
+   "Extinction risk"
+  ],
+  "places": [
+   "Philippines"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -2685,6 +3749,17 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Age and growth",
+   "Fisheries and stock assessment",
+   "Reef fish communities",
+   "Climate and coastal change"
+  ],
+  "places": [
+   "Taiwan"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2712,6 +3787,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Spawning aggregations"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2740,6 +3821,23 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus polyphekadion",
+   "Plectropomus areolatus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Age and growth",
+   "Fisheries and stock assessment",
+   "Fish trade and CITES",
+   "Juveniles and nursery habitat",
+   "Local knowledge and people"
+  ],
+  "places": [
+   "Micronesia"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2767,6 +3865,19 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Pseudojuloides pluto",
+   "Pseudojuloides atavai",
+   "Pseudojuloides proserpina"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "New species and taxonomy"
+  ],
+  "places": [
+   "Micronesia"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2792,6 +3903,22 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Pseudojuloides elongatus",
+   "Pseudojuloides crux",
+   "Pseudojuloides argyreogaster"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Genetics and eDNA",
+   "New species and taxonomy"
+  ],
+  "places": [
+   "Japan",
+   "East Africa and Seychelles",
+   "Australia and New Zealand"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -2824,6 +3951,29 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [
+   "Histology",
+   "Oxidative stress",
+   "Conservation ecology",
+   "Hematology",
+   "Plasma Biochemistry",
+   "Marine Teleost",
+   "Native Immune Functions"
+  ],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Fisheries and stock assessment",
+   "Juveniles and nursery habitat",
+   "Extinction risk",
+   "Reef fish communities",
+   "Contaminants and health"
+  ],
+  "places": [
+   "Florida and southeast US"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2850,6 +4000,22 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Plectropomus areolatus",
+   "Epinephelus polyphekadion",
+   "Epinephelus fuscoguttatus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction",
+   "Juveniles and nursery habitat",
+   "Movement and tagging"
+  ],
+  "places": [
+   "Melanesia"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -2883,6 +4049,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2910,6 +4082,18 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Cirrhilabrus briangreenei",
+   "Cirrhilabrus pylei"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "New species and taxonomy"
+  ],
+  "places": [
+   "Philippines"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2934,6 +4118,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -2970,6 +4160,13 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "New species and taxonomy",
+   "Local knowledge and people"
+  ],
+  "places": [],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3002,6 +4199,17 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus polyphekadion"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Sound"
+  ],
+  "places": [
+   "Polynesia and Hawaii"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3031,6 +4239,17 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus morio"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "Fisheries and stock assessment"
+  ],
+  "places": [
+   "Gulf of Mexico"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3057,6 +4276,19 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Juveniles and nursery habitat",
+   "Extinction risk",
+   "Contaminants and health"
+  ],
+  "places": [
+   "Florida and southeast US"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -3085,6 +4317,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Fish trade and CITES"
+  ],
+  "places": [
+   "Indonesia"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3111,6 +4351,19 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction",
+   "Marine protected areas",
+   "Movement and tagging",
+   "Feeding and behaviour",
+   "Sound"
+  ],
+  "places": [
+   "Micronesia"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3135,6 +4388,17 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Cheilinus undulatus"
+  ],
+  "subjects": [
+   "Fish trade and CITES"
+  ],
+  "places": [
+   "Hong Kong and southern China",
+   "Indonesia"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -3164,6 +4428,14 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Cheilinus undulatus"
+  ],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3192,6 +4464,23 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [
+   "Indian ocean",
+   "Coral Reefs",
+   "Reef Fish",
+   "Deep Reefs",
+   "Rebreather Diving"
+  ],
+  "species": [
+   "Cirrhilabrus wakanda"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "New species and taxonomy"
+  ],
+  "places": [
+   "East Africa and Seychelles"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3218,6 +4507,14 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "New species and taxonomy"
+  ],
+  "places": [
+   "Micronesia"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -3248,6 +4545,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Spawning aggregations"
+  ],
+  "places": [
+   "Gulf of Mexico"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3274,6 +4581,17 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus morio"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Gulf of Mexico"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3299,6 +4617,20 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Cheilinus undulatus"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Fish trade and CITES",
+   "Marine protected areas",
+   "Juveniles and nursery habitat",
+   "Movement and tagging"
+  ],
+  "places": [
+   "Indonesia"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -3328,6 +4660,18 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus aeneus"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Marine protected areas",
+   "Feeding and behaviour"
+  ],
+  "places": [
+   "Mediterranean"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3351,6 +4695,24 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [
+   "Conservation",
+   "Toxicant",
+   "Gulf of Mexico",
+   "bioaccumulation",
+   "Florida",
+   "Atlantic"
+  ],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Contaminants and health"
+  ],
+  "places": [
+   "Gulf of Mexico",
+   "Florida and southeast US"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -3385,6 +4747,17 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [
+   "Pisces, Fishes, Papua New Guinea, New Ireland, Checklist, Distribution, Endemism, New Records"
+  ],
+  "species": [],
+  "subjects": [
+   "New species and taxonomy",
+   "Reef fish communities"
+  ],
+  "places": [
+   "Melanesia"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3414,6 +4787,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus marginatus"
+  ],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3445,6 +4826,27 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [
+   "Reproduction",
+   "Connectivity",
+   "Microsatellite",
+   "Phylogeography",
+   "control region",
+   "Spawning Aggregation",
+   "Pleistocene Glaciation"
+  ],
+  "species": [
+   "Epinephelus polyphekadion",
+   "Plectropomus areolatus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction",
+   "Genetics and eDNA",
+   "Feeding and behaviour"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3471,6 +4873,17 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [
+   "Pisces, Taxonomy, Ichthyology, Mauritius, Systematics, Fairy Wrasse"
+  ],
+  "species": [
+   "Cirrhilabrus sanguineus"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "New species and taxonomy"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3498,6 +4911,26 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [
+   "Alternative Reproductive Tactics",
+   "Spawning Aggregation",
+   "High Mating Density",
+   "Inverse Size-assortment",
+   "Shoal And Pair Courtship Tactics",
+   "Squaretail Coralgrouper"
+  ],
+  "species": [
+   "Plectropomus areolatus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction",
+   "Feeding and behaviour"
+  ],
+  "places": [
+   "India and Sri Lanka"
   ],
   "abstract_only": true,
   "added": "2026-12-24",
@@ -3531,6 +4964,26 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [
+   "Population genetics",
+   "Microsatellites",
+   "Habitat availability",
+   "Cross-amplification",
+   "Reef Fish",
+   "Subestructuring"
+  ],
+  "species": [
+   "Scarus trispinosus",
+   "Scarus rubroviolaceus"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "Marine protected areas",
+   "Extinction risk"
+  ],
+  "places": [
+   "Brazil"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3556,6 +5009,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Plectropomus maculatus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Juveniles and nursery habitat",
+   "Feeding and behaviour"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3588,6 +5051,17 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment"
+  ],
+  "places": [
+   "Bahamas",
+   "Caribbean"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3613,6 +5087,17 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Cirrhilabrus cyanogularis"
+  ],
+  "subjects": [
+   "New species and taxonomy"
+  ],
+  "places": [
+   "Philippines",
+   "Indonesia"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -3640,6 +5125,19 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Scarus niger",
+   "Chlorurus strongylocephalos"
+  ],
+  "subjects": [
+   "Feeding and behaviour",
+   "Reef fish communities",
+   "Climate and coastal change"
+  ],
+  "places": [
+   "Maldives and Chagos"
   ],
   "abstract_only": true,
   "added": "2026-12-24",
@@ -3670,6 +5168,24 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [
+   "Phylogeny",
+   "Biogeography",
+   "speciation",
+   "Labridae",
+   "Western Atlantic",
+   "Eastern Pacific",
+   "New World Halichoeres"
+  ],
+  "species": [
+   "Halichoeres form"
+  ],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [
+   "Eastern Pacific"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3699,6 +5215,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [
+   "Bahamas"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3723,6 +5249,16 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Cirrhilabrus shutmani"
+  ],
+  "subjects": [
+   "New species and taxonomy"
+  ],
+  "places": [
+   "Philippines"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -3749,6 +5285,20 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus adscensionis"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Age and growth",
+   "Fisheries and stock assessment",
+   "Fish trade and CITES",
+   "Aquaculture"
+  ],
+  "places": [
+   "Brazil"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3774,6 +5324,14 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus morio"
+  ],
+  "subjects": [],
+  "places": [
+   "Florida and southeast US"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -3807,6 +5365,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Extinction risk"
+  ],
+  "places": [
+   "Brazil"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3837,6 +5405,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus coioides"
+  ],
+  "subjects": [
+   "Aquaculture"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3865,10 +5441,19 @@
    "CD Stallings"
   ],
   "members": [
-   "Felicia C. Coleman"
+   "Felicia C. Coleman",
+   "Christopher R. Malinowski"
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [],
+  "places": [
+   "Florida and southeast US"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -3898,6 +5483,20 @@
    "grouper",
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus fuscoguttatus",
+   "Cheilinus undulatus"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Age and growth",
+   "Fisheries and stock assessment",
+   "Fish trade and CITES",
+   "Juveniles and nursery habitat",
+   "Reef fish communities"
+  ],
+  "places": [],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3924,6 +5523,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Marine protected areas"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3951,6 +5558,19 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Mycteroperca microlepis"
+  ],
+  "subjects": [
+   "Age and growth",
+   "Genetics and eDNA",
+   "Fisheries and stock assessment"
+  ],
+  "places": [
+   "Gulf of Mexico",
+   "Florida and southeast US"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -3977,6 +5597,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "New species and taxonomy"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4004,6 +5630,16 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Lachnolaimus maximus"
+  ],
+  "subjects": [
+   "Reproduction"
+  ],
+  "places": [
+   "Gulf of Mexico"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -4036,6 +5672,17 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Thalassoma ascensionisand"
+  ],
+  "subjects": [
+   "Juveniles and nursery habitat",
+   "Feeding and behaviour"
+  ],
+  "places": [
+   "Azores, Madeira and Cabo Verde"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4063,6 +5710,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4095,6 +5748,24 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [
+   "Endangered species",
+   "South Atlantic",
+   "Reef Fish",
+   "Epinephelidae",
+   "Artificial Reefs"
+  ],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction",
+   "Extinction risk"
+  ],
+  "places": [
+   "Brazil"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4119,6 +5790,22 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [
+   "Brazil",
+   "Hermaphroditism",
+   "Grouper",
+   "Protogyny"
+  ],
+  "species": [
+   "Alphestes afer"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Age and growth"
+  ],
+  "places": [
+   "Brazil"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -4146,6 +5833,26 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [
+   "Otoliths",
+   "Fisheries Management",
+   "Protogyny",
+   "Pacific Fisheries",
+   "Spawning Aggregations"
+  ],
+  "species": [
+   "Epinephelus maculatus"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction",
+   "Age and growth",
+   "Fisheries and stock assessment",
+   "Fish trade and CITES"
+  ],
+  "places": [
+   "Micronesia"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -4180,6 +5887,28 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [
+   "Movement Ecology",
+   "Acoustic Telemetry",
+   "Marine Reserve",
+   "Marine Protected Areas",
+   "Epinephelidae",
+   "Fish Spawning Aggregation"
+  ],
+  "species": [
+   "Epinephelus fuscoguttatus"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction",
+   "Fisheries and stock assessment",
+   "Marine protected areas",
+   "Movement and tagging",
+   "Sound"
+  ],
+  "places": [
+   "Melanesia"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4208,6 +5937,20 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [
+   "Geological history",
+   "Historical biogeography",
+   "Molecular Dating",
+   "Ancestral Range Reconstruction",
+   "Reef Fishes",
+   "Climate Change Cycles"
+  ],
+  "species": [],
+  "subjects": [
+   "Genetics and eDNA",
+   "Climate and coastal change"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4236,6 +5979,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Plectropomus maculatus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Juveniles and nursery habitat",
+   "Feeding and behaviour"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4262,6 +6015,17 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus morio"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Gulf of Mexico"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -4291,6 +6055,19 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Mycteroperca microlepis"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "Fisheries and stock assessment",
+   "Movement and tagging"
+  ],
+  "places": [
+   "Gulf of Mexico",
+   "Florida and southeast US"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4317,6 +6094,17 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Reproduction",
+   "Age and growth",
+   "Fisheries and stock assessment",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Gulf of Mexico"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -4346,6 +6134,18 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Marine protected areas",
+   "Extinction risk"
+  ],
+  "places": [
+   "Brazil"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -4380,6 +6180,26 @@
    "grouper",
    "wrasse"
   ],
+  "keywords": [
+   "Movement",
+   "Connectivity",
+   "Reserve",
+   "Dispersal",
+   "Marine",
+   "Tropical",
+   "Larval"
+  ],
+  "species": [],
+  "subjects": [
+   "Spawning aggregations",
+   "Fisheries and stock assessment",
+   "Marine protected areas",
+   "Juveniles and nursery habitat",
+   "Movement and tagging",
+   "Feeding and behaviour",
+   "Local knowledge and people"
+  ],
+  "places": [],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4415,6 +6235,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4444,6 +6272,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment"
+  ],
+  "places": [
+   "Brazil"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4470,6 +6308,14 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Spawning aggregations"
+  ],
+  "places": [
+   "Micronesia"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -4507,6 +6353,19 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Genetics and eDNA",
+   "Fisheries and stock assessment",
+   "Feeding and behaviour"
+  ],
+  "places": [
+   "Caribbean"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4538,6 +6397,25 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [
+   "Hybridization",
+   "Parentage analysis",
+   "Coral Trout",
+   "Plectropomus Spp",
+   "Microsatellite Multiplex"
+  ],
+  "species": [
+   "Plectropomus leopardus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "Fisheries and stock assessment",
+   "Aquaculture"
+  ],
+  "places": [
+   "Australia and New Zealand"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4563,6 +6441,15 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Sparisoma axillare"
+  ],
+  "subjects": [
+   "Juveniles and nursery habitat",
+   "Feeding and behaviour"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4589,6 +6476,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4615,6 +6508,15 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Anampses viridis"
+  ],
+  "subjects": [
+   "New species and taxonomy",
+   "Extinction risk"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4647,6 +6549,19 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Plectropomus maculatus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Marine protected areas",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Australia and New Zealand"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4676,6 +6591,21 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara",
+   "Epinephelus adscensionis",
+   "Mycteroperca bonaci",
+   "Mycteroperca interstitialis",
+   "Mycteroperca venenosa",
+   "Epinephelus mystacinus",
+   "Dermatolepis inermis",
+   "Alphestes afer"
+  ],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4703,6 +6633,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus polyphekadion"
+  ],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4730,6 +6668,16 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Cheilinus undulatus"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Fish trade and CITES",
+   "Sound"
+  ],
+  "places": [],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4757,6 +6705,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Juveniles and nursery habitat"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4783,6 +6739,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Spawning aggregations"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4807,6 +6769,17 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Suezichthys rosenblatti"
+  ],
+  "subjects": [
+   "New species and taxonomy"
+  ],
+  "places": [
+   "East Africa and Seychelles",
+   "Eastern Pacific"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -4837,6 +6810,18 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Plectropomus areolatus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction",
+   "Age and growth",
+   "Fisheries and stock assessment"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4872,6 +6857,20 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Plectropomus areolatus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Genetics and eDNA",
+   "Fisheries and stock assessment",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Melanesia"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4902,6 +6901,15 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara",
+   "Epinephelus quinquefasciatus"
+  ],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -4924,10 +6932,21 @@
    "LG Gittens"
   ],
   "members": [
-   "William W. L. Cheung"
+   "William W. L. Cheung",
+   "Yvonne Sadovy de Mitcheson"
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment"
+  ],
+  "places": [
+   "Bahamas"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -4956,6 +6975,19 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Mycteroperca tigris"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Fisheries and stock assessment",
+   "Extinction risk"
+  ],
+  "places": [
+   "Caribbean",
+   "Gulf of Mexico"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -5001,6 +7033,14 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Marine protected areas",
+   "Extinction risk",
+   "Feeding and behaviour"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5027,6 +7067,14 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [
+   "Polynesia and Hawaii"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -5080,6 +7128,21 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction",
+   "Age and growth",
+   "Fisheries and stock assessment",
+   "Juveniles and nursery habitat",
+   "Extinction risk",
+   "Aquaculture"
+  ],
+  "places": [
+   "Brazil",
+   "Caribbean"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5107,6 +7170,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus fuscoguttatus"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Fisheries and stock assessment",
+   "Movement and tagging"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5132,6 +7205,18 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Sparisoma choati"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "New species and taxonomy"
+  ],
+  "places": [
+   "Azores, Madeira and Cabo Verde",
+   "West Africa"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -5165,6 +7250,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Cephalopholis argus"
+  ],
+  "subjects": [
+   "Contaminants and health"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5190,6 +7283,14 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Marine protected areas"
+  ],
+  "places": [
+   "Gulf of Mexico"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -5217,6 +7318,14 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Feeding and behaviour"
+  ],
+  "places": [
+   "Brazil"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5240,6 +7349,15 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Coris sandageri",
+   "Coris sandeyeri"
+  ],
+  "subjects": [],
+  "places": [
+   "Australia and New Zealand"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -5267,6 +7385,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5291,6 +7415,16 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Alphestes afer"
+  ],
+  "subjects": [
+   "Reproduction"
+  ],
+  "places": [
+   "Brazil"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -5324,6 +7458,22 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Cephalopholis argus"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Genetics and eDNA",
+   "Movement and tagging",
+   "Reef fish communities"
+  ],
+  "places": [
+   "Philippines",
+   "East Africa and Seychelles",
+   "Polynesia and Hawaii",
+   "Australia and New Zealand"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5349,6 +7499,12 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Cheilinus undulatus"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5382,6 +7538,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Fish trade and CITES",
+   "Contaminants and health"
+  ],
+  "places": [
+   "Polynesia and Hawaii"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5409,6 +7575,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus morio"
+  ],
+  "subjects": [
+   "Sound"
+  ],
+  "places": [
+   "Florida and southeast US"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5435,6 +7611,15 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus polyphekadion"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Fisheries and stock assessment"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5461,6 +7646,17 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus morio"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Fisheries and stock assessment"
+  ],
+  "places": [
+   "Gulf of Mexico"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -5489,6 +7685,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Mycteroperca microlepis"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5517,6 +7719,15 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "New species and taxonomy",
+   "Reef fish communities"
+  ],
+  "places": [
+   "Taiwan"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5542,6 +7753,15 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus coioides"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5566,6 +7786,19 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara",
+   "Epinephelus morio"
+  ],
+  "subjects": [
+   "Juveniles and nursery habitat",
+   "Reef fish communities",
+   "Climate and coastal change"
+  ],
+  "places": [
+   "Gulf of Mexico"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -5596,6 +7829,16 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Coris julis"
+  ],
+  "subjects": [
+   "Reef fish communities"
+  ],
+  "places": [
+   "Azores, Madeira and Cabo Verde"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5621,6 +7864,21 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Halichoeres rubrovirens",
+   "Thalassoma noronhanum"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "New species and taxonomy",
+   "Juveniles and nursery habitat",
+   "Feeding and behaviour"
+  ],
+  "places": [
+   "Brazil",
+   "Eastern Pacific"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -5648,6 +7906,17 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Cephalopholis panamensis"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Feeding and behaviour"
+  ],
+  "places": [
+   "Eastern Pacific"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5673,6 +7942,15 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Plectropomus areolatus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Movement and tagging"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5702,6 +7980,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus morio"
+  ],
+  "subjects": [],
+  "places": [
+   "Gulf of Mexico"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5727,6 +8013,14 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Halichoeres burekae"
+  ],
+  "subjects": [],
+  "places": [
+   "Gulf of Mexico"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5751,6 +8045,20 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus akaara",
+   "Epinephelus bruneus"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Fisheries and stock assessment",
+   "Juveniles and nursery habitat",
+   "Aquaculture"
+  ],
+  "places": [
+   "Hong Kong and southern China"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -5778,6 +8086,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Reproduction",
+   "Genetics and eDNA",
+   "Feeding and behaviour"
+  ],
+  "places": [],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5804,6 +8120,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5829,6 +8151,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5854,6 +8182,16 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment"
+  ],
+  "places": [
+   "Caribbean"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -5884,6 +8222,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5919,6 +8263,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5946,6 +8296,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Movement and tagging",
+   "Sound"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -5975,6 +8335,15 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Coris julisand",
+   "Centrolabrus caeruleus"
+  ],
+  "subjects": [],
+  "places": [
+   "Azores, Madeira and Cabo Verde"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6000,6 +8369,18 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Halichoeres sazimai"
+  ],
+  "subjects": [
+   "Genetics and eDNA",
+   "New species and taxonomy",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Brazil"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -6032,6 +8413,20 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Marine protected areas",
+   "Juveniles and nursery habitat",
+   "Movement and tagging",
+   "Local knowledge and people"
+  ],
+  "places": [
+   "Brazil"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6057,6 +8452,17 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus coioides",
+   "Cromileptes altivelis"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Juveniles and nursery habitat",
+   "Aquaculture"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6083,6 +8489,18 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Extinction risk",
+   "Local knowledge and people"
+  ],
+  "places": [
+   "Gulf of Mexico"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -6113,6 +8531,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Feeding and behaviour",
+   "Local knowledge and people"
+  ],
+  "places": [],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6144,6 +8572,22 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus guttatus",
+   "Epinephelus itajara",
+   "Epinephelus morio"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction",
+   "Feeding and behaviour",
+   "Sound"
+  ],
+  "places": [
+   "Caribbean",
+   "Florida and southeast US"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6171,6 +8615,15 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [
+   "Brazil",
+   "Caribbean"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6195,6 +8648,14 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "New species and taxonomy"
+  ],
+  "places": [
+   "Gulf of Mexico"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -6224,6 +8685,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus marginatus"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6249,6 +8716,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Fisheries and stock assessment"
+  ],
+  "places": [
+   "Micronesia"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6272,6 +8747,14 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus ongus"
+  ],
+  "subjects": [],
+  "places": [
+   "Japan"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -6301,6 +8784,21 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus itajara"
+  ],
+  "subjects": [
+   "Spawning aggregations",
+   "Fisheries and stock assessment",
+   "Movement and tagging",
+   "Extinction risk",
+   "Feeding and behaviour",
+   "Local knowledge and people"
+  ],
+  "places": [
+   "Brazil"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6325,6 +8823,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus marginatus"
+  ],
+  "subjects": [
+   "Reproduction"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6351,6 +8857,18 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus coioides"
+  ],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Fish trade and CITES",
+   "Aquaculture"
+  ],
+  "places": [
+   "Indonesia"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -6379,6 +8897,17 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Mycteroperca microlepis"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Fisheries and stock assessment",
+   "Juveniles and nursery habitat",
+   "Reef fish communities"
+  ],
+  "places": [],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6406,6 +8935,16 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Plectropomus areolatus",
+   "Epinephelus fuscoguttatus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [],
+  "places": [
+   "Indonesia"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -6435,6 +8974,16 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Labrus bergylta"
+  ],
+  "subjects": [
+   "Feeding and behaviour"
+  ],
+  "places": [
+   "Azores, Madeira and Cabo Verde"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6459,6 +9008,14 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Cephalopholis boenak"
+  ],
+  "subjects": [],
+  "places": [
+   "Hong Kong and southern China"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -6487,6 +9044,19 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Halichoeres bivittatus",
+   "Halichoeres radiatus"
+  ],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [
+   "Brazil",
+   "Florida and southeast US",
+   "Bermuda"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6511,9 +9081,51 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
+ },
+ {
+  "doi": "10.1111/j.0022-1112.2004.00503.x",
+  "title": "Early gonadal development and primary males in the protogynous epinepheline, <i>Cephalopholis boenak</i>",
+  "year": 2004,
+  "date": "2004-09-20",
+  "type": "journal-article",
+  "journal": "Journal of Fish Biology",
+  "volume": "65",
+  "issue": "4",
+  "pages": "987-1002",
+  "oa_url": "",
+  "authors": [
+   "M. Liu",
+   "Y. Sadovy"
+  ],
+  "members": [
+   "Yvonne Sadovy de Mitcheson"
+  ],
+  "groups": [
+   "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Cephalopholis boenak"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Hong Kong and southern China"
+  ],
+  "abstract_only": false,
+  "added": "2026-12-24",
+  "emailed": "older paper"
  },
  {
   "doi": "10.1590/s1679-62252004000100004",
@@ -6536,6 +9148,18 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Mycteroperca bonaci"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Fisheries and stock assessment",
+   "Feeding and behaviour"
+  ],
+  "places": [
+   "Brazil"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -6563,9 +9187,53 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Fish trade and CITES"
+  ],
+  "places": [
+   "Hong Kong and southern China"
+  ],
   "abstract_only": true,
   "added": "2026-12-24",
   "emailed": "baseline"
+ },
+ {
+  "doi": "10.1023/b:rfbf.0000033122.90679.97",
+  "title": "The Humphead Wrasse, Cheilinus Undulatus: Synopsis of a Threatened and Poorly Known Giant Coral Reef Fish",
+  "year": 2003,
+  "date": "2003-09",
+  "type": "journal-article",
+  "journal": "Reviews in Fish Biology and Fisheries",
+  "volume": "13",
+  "issue": "3",
+  "pages": "327-364",
+  "oa_url": "",
+  "authors": [
+   "Y. Sadovy",
+   "M. Kulbicki",
+   "P. Labrosse",
+   "Y. Letourneur",
+   "P. Lokani",
+   "T.J. Donaldson"
+  ],
+  "members": [
+   "Yvonne Sadovy de Mitcheson"
+  ],
+  "groups": [
+   "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Cheilinus undulatus"
+  ],
+  "subjects": [],
+  "places": [],
+  "abstract_only": false,
+  "added": "2026-12-24",
+  "emailed": "older paper"
  },
  {
   "doi": "10.1590/s1516-89132003000300009",
@@ -6591,6 +9259,18 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus marginatus"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Marine protected areas",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Brazil"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6613,11 +9293,20 @@
    "Y. Sadovy"
   ],
   "members": [
-   "Kevin L. Rhodes"
+   "Kevin L. Rhodes",
+   "Yvonne Sadovy de Mitcheson"
   ],
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus polyphekadion"
+  ],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6645,6 +9334,17 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Mycteroperca microlepis"
+  ],
+  "subjects": [
+   "Age and growth",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "Gulf of Mexico"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6670,6 +9370,17 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus andersoni"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Juveniles and nursery habitat"
+  ],
+  "places": [
+   "South Africa"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -6697,6 +9408,16 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus polyphekadion"
+  ],
+  "subjects": [
+   "Spawning aggregations"
+  ],
+  "places": [
+   "Micronesia"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6722,6 +9443,12 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [
+   "Cheilinus undulatus"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6749,6 +9476,15 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Cephalopholis only",
+   "Anyperodon leucogrammicus"
+  ],
+  "subjects": [
+   "Genetics and eDNA"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6772,6 +9508,14 @@
   ],
   "groups": [
    "wrasse"
+  ],
+  "keywords": [],
+  "species": [
+   "Bodianus rufus"
+  ],
+  "subjects": [],
+  "places": [
+   "Brazil"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -6805,6 +9549,10 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6831,6 +9579,16 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus morio"
+  ],
+  "subjects": [
+   "Reproduction"
+  ],
+  "places": [
+   "Gulf of Mexico"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -6859,6 +9617,15 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Plectropomus leopardus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [],
+  "places": [
+   "Australia and New Zealand"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6883,6 +9650,15 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Plectropomus leopardus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [],
+  "places": [
+   "Australia and New Zealand"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6906,6 +9682,17 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Plectropomus leopardus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Spawning aggregations"
+  ],
+  "places": [
+   "Australia and New Zealand"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -6933,6 +9720,15 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Spawning aggregations",
+   "Reproduction"
+  ],
+  "places": [
+   "Gulf of Mexico"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -6957,6 +9753,16 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [
+   "Spawning aggregations"
+  ],
+  "places": [
+   "Caribbean"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -6984,9 +9790,50 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Plectropomus leopardus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [],
+  "places": [
+   "Australia and New Zealand"
+  ],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
+ },
+ {
+  "doi": "10.1006/jfbi.1995.0092",
+  "title": "Sexual development and sexuality in the Nassau grouper",
+  "year": 1995,
+  "date": "1995-06",
+  "type": "journal-article",
+  "journal": "Journal of Fish Biology",
+  "volume": "46",
+  "issue": "6",
+  "pages": "961-976",
+  "oa_url": "",
+  "authors": [
+   "Y Sadovy"
+  ],
+  "members": [
+   "Yvonne Sadovy de Mitcheson"
+  ],
+  "groups": [
+   "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus striatus"
+  ],
+  "subjects": [
+   "Reproduction"
+  ],
+  "places": [],
+  "abstract_only": false,
+  "added": "2026-12-24",
+  "emailed": "older paper"
  },
  {
   "doi": "10.1007/bf00023825",
@@ -7010,6 +9857,12 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus guttatus"
+  ],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -7036,9 +9889,49 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus guttatus"
+  ],
+  "subjects": [
+   "Reproduction"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
+ },
+ {
+  "doi": "10.2307/1447001",
+  "title": "Aggregation and Spawning in the Tiger Grouper, Mycteroperca tigris (Pisces: Serranidae)",
+  "year": 1994,
+  "date": "1994-05-16",
+  "type": "journal-article",
+  "journal": "Copeia",
+  "volume": "1994",
+  "issue": "2",
+  "pages": "511",
+  "oa_url": "",
+  "authors": [
+   "Y. Sadovy",
+   "P. L. Colin",
+   "M. L. Domeier"
+  ],
+  "members": [
+   "Yvonne Sadovy de Mitcheson"
+  ],
+  "groups": [
+   "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Mycteroperca tigris"
+  ],
+  "subjects": [],
+  "places": [],
+  "abstract_only": false,
+  "added": "2026-12-24",
+  "emailed": "older paper"
  },
  {
   "doi": "10.1139/f94-015",
@@ -7060,6 +9953,17 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus guttatus"
+  ],
+  "subjects": [
+   "Age and growth"
+  ],
+  "places": [
+   "Caribbean",
+   "Bermuda"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -7084,6 +9988,18 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Plectropomus maculates",
+   "Plectropomus maculatus",
+   "Coral trouts (Plectropomus)"
+  ],
+  "subjects": [
+   "Reproduction"
+  ],
+  "places": [
+   "Australia and New Zealand"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -7111,6 +10027,14 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus guttatus"
+  ],
+  "subjects": [
+   "Spawning aggregations"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -7135,6 +10059,10 @@
   "groups": [
    "wrasse"
   ],
+  "keywords": [],
+  "species": [],
+  "subjects": [],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
@@ -7158,6 +10086,18 @@
   ],
   "groups": [
    "grouper"
+  ],
+  "keywords": [],
+  "species": [
+   "Epinephelus marginatus"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Marine protected areas",
+   "Feeding and behaviour"
+  ],
+  "places": [
+   "Mediterranean"
   ],
   "abstract_only": false,
   "added": "2026-12-24",
@@ -7183,6 +10123,15 @@
   "groups": [
    "grouper"
   ],
+  "keywords": [],
+  "species": [
+   "Epinephelus polyphekadion"
+  ],
+  "subjects": [
+   "Reproduction",
+   "Genetics and eDNA"
+  ],
+  "places": [],
   "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"

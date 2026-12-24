@@ -7,7 +7,7 @@ on:
     - cron: "23 2 1 * *"
   push:
     branches: [main]
-    paths: ["data/members.csv", "data/decisions.csv", "config.json", "site/**", "scripts/**", ".github/workflows/publications.yml"]
+    paths: ["data/members.csv", "data/decisions.csv", "data/highlights.json", "config.json", "site/**", "scripts/**", ".github/workflows/publications.yml"]
   workflow_dispatch:
     inputs:
       email:
@@ -30,7 +30,7 @@ jobs:
       mode: ${{ steps.mode.outputs.mode }}
     steps:
       - uses: actions/checkout@v7
-        with: { ref: main }
+        with: { ref: main, fetch-depth: 0 }
       - uses: actions/setup-python@v7
         with: { python-version: "3.13" }
       - run: python tests/test_matching.py
@@ -38,7 +38,15 @@ jobs:
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
-        run: python scripts/update.py
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # a page or wording change does not need a new search
+          if [ "$EVENT" = push ] && files=$(git diff --name-only "$BEFORE" HEAD 2>/dev/null) && ! echo "$files" | grep -q '^data/members.csv$'; then
+            python scripts/update.py --decisions-only
+          else
+            python scripts/update.py
+          fi
       - name: Save the results
         run: |
           git config user.name "github-actions[bot]"
