@@ -6,14 +6,15 @@
 <title>{{site_title}} | {{group_name}}</title>
 <meta name="description" content="Publications on groupers and wrasses by members of the {{group_name}}.">
 <link rel="alternate" type="application/rss+xml" title="{{site_title}}" href="feed.xml">
-<style>{{css}}</style>
+<style>{{css}}.past{border-top:1px solid var(--line)}.past summary{cursor:pointer;font-size:1.25rem;font-weight:600;padding:1.4rem 0}
+</style>
 </head>
 <body>
 <header><div class="wrap">
 {{nav}}
 <p class="group">{{group_name}}</p>
 <h1>{{site_title}}</h1>
-<p>Research by the group’s members. Each mark is one publication. Select a year to see its papers.</p>
+<p>Research by the group’s members since the group began in 1998. Each mark is one publication. Select a year to see its papers.</p>
 <div class="plot"><div class="years" id="years"></div></div>
 <div class="key"><span><i class="mark"></i>Groupers</span><span><i class="mark wrasse"></i>Wrasses and parrotfishes</span><span><i class="mark both"></i>Both</span></div>
 </div></header>
@@ -41,22 +42,22 @@ const kind=p=>p.groups.length>1?' both':p.groups[0]==='wrasse'?' wrasse':'';
 const fmt=d=>new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
 const safe=u=>/^https?:\/\//i.test(u)?u:'';
 D.pubs.forEach(p=>{p.text=norm([p.title.replace(/<\/?i>/g,''),p.authors.join(' '),p.members.join(' '),p.journal,p.year].join(' '))});
-const first=D.pubs.map(p=>p.added).sort()[0];
+const first=D.pubs.map(p=>p.added).filter(Boolean).sort()[0],old=p=>!!p.year&&p.year<D.start;
 let year='';
 function titled(node,t){t.split(/(<i>.*?<\/i>)/).forEach(s=>{const m=s.match(/^<i>(.*)<\/i>$/);node.append(m?el('i','',m[1]):s)})}
 function matches(skipYear){const q=norm($('q').value).split(/\s+/).filter(Boolean),m=$('member').value,f=$('fish').value;
  return D.pubs.filter(p=>q.every(w=>p.text.includes(w))&&(!m||p.members.includes(m))&&(!f||p.groups.includes(f))&&(skipYear||!year||String(p.year||NONE)===year))}
-function plot(){const ys=D.pubs.map(p=>p.year).filter(Boolean),box=$('years');if(!ys.length)return;
+function plot(){const ys=D.pubs.filter(p=>!old(p)).map(p=>p.year).filter(Boolean),box=$('years');if(!ys.length)return;
  const focus=document.activeElement&&document.activeElement.dataset.y,by={};matches(true).forEach(p=>(by[p.year]=by[p.year]||[]).push(p));
- const all={};D.pubs.forEach(p=>all[p.year]=(all[p.year]||0)+1);delete all[null];
+ const all={};D.pubs.filter(p=>!old(p)).forEach(p=>all[p.year]=(all[p.year]||0)+1);delete all[null];
  const top=Math.max(...Object.values(all)),room=innerWidth<=640?150:195,step=Math.min(17,room/top);
  box.style.setProperty('--m',Math.max(2,step*.78)+'px');box.style.setProperty('--gap',step*.2+'px');box.style.setProperty('--h',step*top+42+'px');box.textContent='';
  for(let y=Math.min(...ys);y<=Math.max(...ys);y++){const ps=by[y]||[],b=el(ps.length?'button':'div','yr'),s=el('span','stack');
   if(ps.length){b.type='button';b.dataset.y=y;b.setAttribute('aria-pressed',String(y)===year);b.setAttribute('aria-label',y+': '+ps.length+(ps.length===1?' publication':' publications'));b.title=b.getAttribute('aria-label');b.onclick=()=>{year=year===String(y)?'':String(y);draw()}}
   ps.slice().sort((a,c)=>kind(a).localeCompare(kind(c))).forEach(p=>s.append(el('span','mark'+kind(p))));
-  b.append(s,el('span','lab',y%5===0?y:''));box.append(b)}
+  b.append(s,el('span','lab',y%5===0||y===D.start?y:''));box.append(b)}
  if(focus){const b=box.querySelector('[data-y="'+focus+'"]');if(b)b.focus()}}
-function item(p){const li=el('li'),h=el('h3'),a=el('a');a.href='https://doi.org/'+encodeURI(p.doi).replace(/#/g,'%23').replace(/\?/g,'%3F');titled(a,p.title);h.append(a);li.append(el('span','mark'+kind(p)),h);
+function item(p){const li=el('li'),h=el('h3'),a=el(p.url?'a':'span');if(p.url)a.href=p.doi?'https://doi.org/'+encodeURI(p.doi).replace(/#/g,'%23').replace(/\?/g,'%3F'):p.url;titled(a,p.title);h.append(a);li.append(el('span','mark'+kind(p)),h);
  const au=el('p'),show=p.authors.length>12?p.authors.slice(0,10):p.authors;au.append(show.join(', ')+(show.length<p.authors.length?', and '+(p.authors.length-show.length)+' more':''));li.append(au);
  const j=el('p');if(p.journal){const i=el('i');titled(i,p.journal);j.append(i)}
  const v=p.volume?(p.journal?' ':'')+p.volume+(p.issue?'('+p.issue+')':''):'';j.append(v+(p.pages?(v||p.journal?', ':'')+p.pages:''));
@@ -65,9 +66,10 @@ function item(p){const li=el('li'),h=el('h3'),a=el('a');a.href='https://doi.org/
  if(safe(p.oa_url)){const o=el('a','','Free full text');o.href=p.oa_url;m.append('. ',o)}
  if(p.added>first&&p.year>=new Date().getFullYear()-1&&Date.now()-Date.parse(p.added)<75*864e5)m.append('. ',el('span','new','New'));
  if(p.abstract_only)m.append('. '+({grouper:'Groupers',wrasse:'Wrasses or parrotfishes'}[p.groups.length>1?'':p.groups[0]]||'Groupers and wrasses')+' named in the abstract');if(p.members.length)li.append(m);return li}
-function list(){const ps=matches(),by=new Map(),box=$('list');ps.forEach(p=>{const y=String(p.year||NONE);by.has(y)?by.get(y).push(p):by.set(y,[p])});box.textContent='';
- [...by.keys()].sort((a,b)=>a===NONE?1:b===NONE?-1:b-a).forEach(y=>{const s=el('section'),o=el('ol');by.get(y).forEach(p=>o.append(item(p)));s.append(el('h2','',y),o);box.append(s)});
- $('count').textContent=ps.length?ps.length+(ps.length===1?' publication':' publications')+(year?' from '+year:''):D.pubs.length?'No publications match. Try fewer words or clear the filters.':'No publications yet.';
+function list(){const ps=matches(),by=new Map(),box=$('list'),past=el('div');ps.forEach(p=>{const y=String(p.year||NONE);by.has(y)?by.get(y).push(p):by.set(y,[p])});box.textContent='';
+ [...by.keys()].sort((a,b)=>a===NONE?1:b===NONE?-1:b-a).forEach(y=>{const s=el('section'),o=el('ol');by.get(y).forEach(p=>o.append(item(p)));s.append(el('h2','',y),o);(old({year:+y})?past:box).append(s)});
+ const now=ps.filter(p=>!old(p)).length,was=ps.length-now;if(was){const d=el('details','past');d.open=!!($('q').value||$('member').value||$('fish').value);d.append(el('summary','','Before the group began in '+D.start+' ('+was+(was===1?' publication)':' publications)')),past);box.append(d)}
+ $('count').textContent=ps.length?now+(now===1?' publication':' publications')+(year?' from '+year:D.start?' since '+D.start:'')+(was?', and '+was+' from before':''):D.pubs.length?'No publications match. Try fewer words or clear the filters.':'No publications yet.';
  $('clear').hidden=!(year||$('q').value||$('member').value||$('fish').value)}
 function draw(){plot();list()}
 [...D.members].sort((a,b)=>a.localeCompare(b)).forEach(m=>{const o=el('option','',m);o.value=m;$('member').append(o)});

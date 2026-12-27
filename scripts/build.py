@@ -2,6 +2,7 @@
 import datetime as dt, html, json, shutil
 from email.utils import format_datetime
 from common import *
+import extras
 import tags
 
 OUT = ROOT / "_site"
@@ -29,15 +30,23 @@ def write_page(name, data, cfg, save_as=None):
 def main():
     cfg, state = config(), load_json(STATE, {})
     pubs = load_json(PUBS, [])
-    shown = [{k: p[k] for k in ("doi", "title", "year", "type", "journal", "volume", "issue", "pages",
+    searched = list(pubs)                   # the news feed carries only these
+    years = {clean_doi(d["doi"]): d["year"] for d in read_csv(DECISIONS) if d["decision"].lower() in ("yes", "y")}
+    for p in pubs:                          # a year typed in decisions.csv fills a missing one
+        if not p["year"] and years.get(p["doi"], "").isdigit():
+            p["year"], p["date"] = int(years[p["doi"]]), years[p["doi"]]
+    pubs = sorted(pubs + extras.load(pubs), key=lambda p: (p["date"] or "", p["doi"]), reverse=True)
+    for p in pubs:
+        p.setdefault("url", "https://doi.org/" + p["doi"])
+    shown = [{k: p[k] for k in ("url", "doi", "title", "year", "type", "journal", "volume", "issue", "pages",
                                 "authors", "members", "groups", "oa_url", "added", "abstract_only")} for p in pubs]
     names = [r["name"] for r in read_csv(MEMBERS) if r.get("name")]
-    data = embed({"pubs": shown, "members": names, "checked": state.get("last_checked", "")})
+    data = embed({"pubs": shown, "members": names, "checked": state.get("last_checked", ""), "start": cfg.get("start_year", 0)})
     shutil.rmtree(OUT, ignore_errors=True)
     OUT.mkdir()
     write_page("index.html", data, cfg)
 
-    lite = [{k: p.get(k, []) for k in ("doi", "title", "year", "members", "species", "subjects", "places", "keywords")} for p in pubs]
+    lite = [{k: p.get(k, []) for k in ("url", "title", "year", "members", "species", "subjects", "places", "keywords")} for p in pubs]
     people = [{"name": r["name"], "orcid": r.get("orcid", "")} for r in read_csv(MEMBERS) if r.get("name")]
     write_page("members.html", embed({"pubs": lite, "people": people, "common": tags.COMMON}), cfg)
 
@@ -59,7 +68,7 @@ def main():
         shutil.copytree(ROOT / "site/art", OUT / "art")
 
     items = ""
-    for p in sorted(pubs, key=lambda p: (p["added"], p["date"]), reverse=True)[:50]:
+    for p in sorted(searched, key=lambda p: (p["added"], p["date"]), reverse=True)[:50]:
         when = dt.datetime.fromisoformat(p["added"]).replace(tzinfo=dt.timezone.utc)
         link = html.escape("https://doi.org/" + p["doi"])
         about = html.escape(f"{', '.join(p['authors'][:8])}{' et al.' if len(p['authors']) > 8 else ''}. {p['journal']} ({p['year'] or 'no date'})")

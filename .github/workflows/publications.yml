@@ -7,7 +7,7 @@ on:
     - cron: "23 2 1 * *"
   push:
     branches: [main]
-    paths: ["data/members.csv", "data/decisions.csv", "data/highlights.json", "config.json", "site/**", "scripts/**", ".github/workflows/publications.yml"]
+    paths: ["data/members.csv", "data/decisions.csv", "data/highlights.json", "data/extra_papers.csv", "config.json", "site/**", "scripts/**", ".github/workflows/publications.yml"]
   workflow_dispatch:
     inputs:
       email:

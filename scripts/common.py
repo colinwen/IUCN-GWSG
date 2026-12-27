@@ -1,5 +1,5 @@
 """Shared helpers. Standard library only, so nothing needs installing."""
-import csv, json, re, unicodedata
+import csv, io, json, re, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -21,10 +21,15 @@ def config():
 
 
 def read_csv(path):
-    # utf-8-sig copes with files saved by Excel
-    with open(path, encoding="utf-8-sig", newline="") as f:
-        return [{(k or "").strip(): (v or "").strip() for k, v in r.items() if k and not isinstance(v, list)}
-                for r in csv.DictReader(f)]
+    # copes with the ways Excel saves a CSV file: byte mark, old encoding, semicolons
+    raw = path.read_bytes()
+    try:
+        text = raw.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        text = raw.decode("cp1252", "replace")
+    head = text.split("\n", 1)[0]
+    rows = csv.DictReader(io.StringIO(text, newline=""), delimiter=";" if head.count(";") > head.count(",") else ",")
+    return [{(k or "").strip(): (v or "").strip() for k, v in r.items() if k and not isinstance(v, list)} for r in rows]
 
 
 def write_decisions(rows):

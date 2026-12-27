@@ -12,5 +12,6 @@
   ],
   "include_last_year_until_month": 3,
   "repository": "colinwen/IUCN-GWSG",
-  "confirm_email": ""
+  "confirm_email": "",
+  "start_year": 1998
 }

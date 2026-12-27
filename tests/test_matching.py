@@ -33,4 +33,5 @@ assert update.search_from(dt.date(2027, 1, 1), 3) == "2026-01-01"
 assert update.search_from(dt.date(2027, 3, 1), 3) == "2026-01-01"
 assert update.search_from(dt.date(2027, 4, 1), 3) == "2027-01-01"
 assert update.search_from(dt.date(2027, 1, 1), 0) == "2027-01-01"
+assert update.name_match({"name": "Sadovy, Y. J.", "given": "", "family": ""}, S) is not None
 print("Matching checks passed.")

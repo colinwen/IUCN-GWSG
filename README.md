@@ -31,7 +31,11 @@ Never put email addresses in a file here: everyone can read a public repository.
 
 **Check doubtful papers.** Edit `data/decisions.csv` and put `yes` or `no` under `decision`. The site updates when you save.
 
-**Add a missing paper.** Add a row to `data/decisions.csv` with its DOI and `yes`.
+**Start year.** The chart and main count begin at `start_year` in `config.json`. Older papers are in a closed section at the end of the list.
+
+**Add papers without a DOI.** Fill in `data/extra_papers.csv`, one row per paper. Title, authors (separated by semicolons) and year are required. Members are recognised from the authors; use `members` if a name is missed. `fish` is `grouper`, `wrasse` or `both`. If the search finds the same title later, the row is ignored.
+
+**Add a missing paper that has a DOI.** Add a row to `data/decisions.csv` with its DOI and `yes`.
 
 **Remove a wrong paper.** Add a row with its DOI and `no`.
 

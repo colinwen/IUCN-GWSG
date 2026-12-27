@@ -37,7 +37,7 @@ details{margin-top:.8rem}summary{cursor:pointer;color:var(--wrasse)}details ul{m
 <div id="list"></div>
 </main>
 <footer><div class="wrap">
-<p>Fish, subjects and places are picked out automatically from titles, abstracts and keywords. Some papers have no public abstract, so a member’s work may be wider than shown here.</p>
+<p>Fish, subjects and places are picked out automatically from titles, abstracts and keywords. Counts include papers from before the group began. Some papers have no public abstract, so a member’s work may be wider than shown here.</p>
 <p>“Similar work” compares these papers only. Members may already work together in other ways.</p>
 </div></footer>
 <script type="application/json" id="data">{{data}}</script>
@@ -45,6 +45,7 @@ details{margin-top:.8rem}summary{cursor:pointer;color:var(--wrasse)}details ul{m
 const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),F=['species','subjects','places'];
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const norm=s=>s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),bare=s=>s.replace(/<\/?i>/g,'');
+const link=u=>encodeURI(decodeURI(u)).replace(/#/g,'%23');
 const nice=(f,v)=>f==='species'&&D.common[v]?D.common[v]:v;
 const tally=(ps,f)=>{const c=new Map();ps.forEach(p=>p[f].forEach(v=>c.set(v,(c.get(v)||0)+1)));return [...c].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))};
 D.pubs.forEach(p=>{p.text=norm([bare(p.title),...F.flatMap(f=>p[f]),...p.species.map(s=>D.common[s]||''),...p.keywords].join(' '))});
@@ -64,7 +65,7 @@ function card(m,hits){const a=el('article'),l=el('div');l.append(el('h2','',m.na
  if(m.near.length){const dd=el('dd');m.near.forEach((x,i)=>{if(i)dd.append(el('br'));const b=el('button','tag',x.o.name);b.type='button';b.onclick=()=>{reset();$('q').value=x.o.name;draw();scrollTo({top:document.querySelector('.tools').offsetTop-8})};
   dd.append(b,': '+x.shared.slice(0,3).map(s=>nice(s.f,s.v)).join(', ')+(x.joint?'. '+x.joint+(x.joint===1?' paper together':' papers together'):''))});d.append(el('dt','','Similar work'),dd)}
  r.append(d);const e=el('details'),u=el('ul');e.append(el('summary','',hits.length===m.ps.length?'Show papers':'Show '+hits.length+(hits.length===1?' matching paper':' matching papers')),u);
- hits.forEach(p=>{const li=el('li'),k=el('a','',bare(p.title));k.href='https://doi.org/'+encodeURI(p.doi);li.append(k,p.year&&!Array.isArray(p.year)?' ('+p.year+')':'');u.append(li)});r.append(e);a.append(r);return a}
+ hits.forEach(p=>{const li=el('li'),k=el(p.url?'a':'span','',bare(p.title));if(p.url)k.href=link(p.url);li.append(k,p.year&&!Array.isArray(p.year)?' ('+p.year+')':'');u.append(li)});r.append(e);a.append(r);return a}
 function reset(){['q',...F].forEach(i=>$(i).value='')}
 function draw(){const q=norm($('q').value).split(/\s+/).filter(Boolean),on=F.filter(f=>$(f).value),box=$('list');box.textContent='';
  const out=people.map(m=>{const byName=q.length&&q.every(w=>m.n.includes(w));return {m,hits:m.ps.filter(p=>on.every(f=>p[f].includes($(f).value))&&(byName||q.every(w=>p.text.includes(w)))),byName}}).filter(x=>x.hits.length||(!on.length&&(!q.length||x.byName)));

@@ -749,44 +749,6 @@
   "emailed": "baseline"
  },
  {
-  "doi": "10.5343/bms.2025.0048",
-  "title": "Direct observation of white margate spawning in the southern Bahamas",
-  "year": 2026,
-  "date": "2026-01-01",
-  "type": "journal-article",
-  "journal": "Bulletin of Marine Science",
-  "volume": "102",
-  "issue": "1",
-  "pages": "57-60",
-  "oa_url": "",
-  "authors": [
-   "Krista D Sherman"
-  ],
-  "members": [
-   "Krista D. Sherman"
-  ],
-  "groups": [
-   "grouper"
-  ],
-  "keywords": [],
-  "species": [
-   "Epinephelus striatus"
-  ],
-  "subjects": [
-   "Spawning aggregations",
-   "Reproduction",
-   "Fisheries and stock assessment",
-   "Feeding and behaviour",
-   "Local knowledge and people"
-  ],
-  "places": [
-   "Bahamas"
-  ],
-  "abstract_only": true,
-  "added": "2026-12-24",
-  "emailed": "baseline"
- },
- {
   "doi": "10.37002/biodiversidadebrasileira.v15i4.2781",
   "title": "Conectando para conservar: a importância da Reserva Extrativista Marinha da Lagoa do Jequiá para o mero, Epinephelus itajara (Lichtenstein, 1822)",
   "year": 2025,
@@ -1610,70 +1572,6 @@
    "East Africa and Seychelles"
   ],
   "abstract_only": true,
-  "added": "2026-12-24",
-  "emailed": "baseline"
- },
- {
-  "doi": "10.1201/9780429087899-8",
-  "title": "Epinephelus species",
-  "year": 2024,
-  "date": "2024-07-31",
-  "type": "book-chapter",
-  "journal": "Groupers of the World",
-  "volume": "",
-  "issue": "",
-  "pages": "71-258",
-  "oa_url": "",
-  "authors": [
-   "Matthew T Craig",
-   "Yvonne J Sadovy de Mitcheson",
-   "Phillip C Heemstra"
-  ],
-  "members": [
-   "Yvonne Sadovy de Mitcheson",
-   "Matthew T. Craig"
-  ],
-  "groups": [
-   "grouper"
-  ],
-  "keywords": [],
-  "species": [],
-  "subjects": [],
-  "places": [],
-  "abstract_only": false,
-  "added": "2026-12-24",
-  "emailed": "baseline"
- },
- {
-  "doi": "10.1201/9780429087899-14",
-  "title": "Plectropomus species",
-  "year": 2024,
-  "date": "2024-07-31",
-  "type": "book-chapter",
-  "journal": "Groupers of the World",
-  "volume": "",
-  "issue": "",
-  "pages": "331-348",
-  "oa_url": "",
-  "authors": [
-   "Matthew T Craig",
-   "Yvonne J Sadovy de Mitcheson",
-   "Phillip C Heemstra"
-  ],
-  "members": [
-   "Yvonne Sadovy de Mitcheson",
-   "Matthew T. Craig"
-  ],
-  "groups": [
-   "grouper"
-  ],
-  "keywords": [],
-  "species": [
-   "Coral trouts (Plectropomus)"
-  ],
-  "subjects": [],
-  "places": [],
-  "abstract_only": false,
   "added": "2026-12-24",
   "emailed": "baseline"
  },
