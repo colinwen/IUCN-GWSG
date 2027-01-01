@@ -749,6 +749,45 @@
   "emailed": "baseline"
  },
  {
+  "doi": "10.11646/zootaxa.5741.1.4",
+  "title": "A catalogue of coral reef fishes from the Sugud Islands Marine Conservation Area, Sabah, Malaysia",
+  "year": 2026,
+  "date": "2026-01-05",
+  "type": "journal-article",
+  "journal": "Zootaxa",
+  "volume": "5741",
+  "issue": "1",
+  "pages": "115-147",
+  "oa_url": "",
+  "authors": [
+   "FUNG CHEN CHUNG",
+   "LEONY SIKIM",
+   "DAVIES AUSTIN SPIJI",
+   "BERNADETTE MABEL MANJAJI-MATSUMOTO"
+  ],
+  "members": [
+   "Achier Chung"
+  ],
+  "groups": [
+   "wrasse"
+  ],
+  "keywords": [],
+  "species": [],
+  "subjects": [
+   "Fisheries and stock assessment",
+   "Fish trade and CITES",
+   "Marine protected areas",
+   "Extinction risk",
+   "Reef fish communities"
+  ],
+  "places": [
+   "Malaysia"
+  ],
+  "abstract_only": true,
+  "added": "2027-01-01",
+  "emailed": null
+ },
+ {
   "doi": "10.37002/biodiversidadebrasileira.v15i4.2781",
   "title": "Conectando para conservar: a importância da Reserva Extrativista Marinha da Lagoa do Jequiá para o mero, Epinephelus itajara (Lichtenstein, 1822)",
   "year": 2025,
